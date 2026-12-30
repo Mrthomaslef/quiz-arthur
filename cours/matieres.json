@@ -1,6 +1,6 @@
 {
-  "partiel": false,
-  "annonce": "30 questions pour commencer, 300 au total aujourd’hui.",
+  "partiel": true,
+  "annonce": "",
   "matieres": [
     { "id": "droit-social", "prefixe": "ds", "nom": "Droit social", "themes": [
       { "id": "t1", "no": 1, "nom": "Notion et histoire du droit social" },

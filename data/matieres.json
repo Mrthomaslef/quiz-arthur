@@ -1,7 +1,7 @@
 {
- "version": "69fa12b7",
- "partiel": false,
- "annonce": "30 questions pour commencer, 300 au total aujourd’hui.",
+ "version": "fe58b6b8",
+ "partiel": true,
+ "annonce": "",
  "matieres": [
   {
    "id": "droit-social",
