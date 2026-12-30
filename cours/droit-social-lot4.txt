@@ -1,0 +1,449 @@
+@lot 4
+
+#08-05 2 D S16
+Quelle est la nature juridique de l’épargne salariale (intéressement, participation, PEE) au regard de la rémunération ?
++ Elle ne constitue pas du salaire au sens strict et profite d’un régime social et fiscal de faveur
+- Elle constitue du salaire de base et entre dans le calcul du minimum légal horaire
+- Elle est assimilée à un remboursement de frais professionnels sans plafonnement
+- Elle remplace les heures supplémentaires au-delà du contingent annuel légal
+> L’épargne salariale est un accessoire distinct du salaire au sens strict, d’où son régime social et fiscal avantageux. À la différence des primes ou commissions, elle ne s’ajoute pas au salaire pour vérifier le SMIC.
+
+#08-06 2 C S16
+Quel est le montant horaire brut du SMIC au 1er janvier 2026 indiqué dans le support ?
++ 12,02 € brut de l’heure
+- 11,65 € brut de l’heure
+- 12,50 € brut de l’heure
+- 13,10 € brut de l’heure
+> Le support retient 12,02 € brut de l’heure au 1er janvier 2026 (soit 1 823,03 € brut par mois à temps plein). À noter : le SMIC a ensuite été revalorisé à 12,31 € au 1er juin 2026.
+
+#08-07 2 C N60
+D’après l’article L. 3231-5 du Code du travail, à partir de quelle hausse de l’indice des prix à la consommation le SMIC est-il revalorisé automatiquement ?
++ Au moins 2 %
+- Au moins 1 %
+- Au moins 3 %
+- Au moins 5 %
+> Une hausse d’au moins 2 % de l’indice des prix déclenche la revalorisation automatique du SMIC à due proportion. En dehors du SMIC, l’indexation automatique des salaires sur l’inflation reste interdite.
+
+#08-08 2 P S16
+Une convention collective de branche prévoit un salaire minimum de 1 950 € brut pour un poste. L’employeur peut-il payer le salarié au SMIC, qui est inférieur ?
++ Non, le minimum conventionnel supérieur au SMIC s’impose à l’employeur
+- Oui, car le SMIC est le seul plancher obligatoire en droit du travail
+- Oui, si le salarié accepte cette rémunération par écrit dans son contrat
+- Non, sauf si l’entreprise compte moins de 50 salariés en équivalent temps plein
+> Les minima conventionnels fixés par la branche s’imposent dès qu’ils dépassent le SMIC. En vertu du principe de faveur, le contrat individuel ne peut pas prévoir moins que la convention applicable.
+
+#08-09 2 C S16,N62
+Sous le principe « à travail égal, salaire égal », qu’est-ce qui peut justifier une différence de rémunération entre deux salariés occupant un poste identique ?
++ Des éléments objectifs, pertinents et vérifiables (comme l’ancienneté ou l’expérience utile)
+- La seule liberté de négociation individuelle sans justification objective particulière
+- La simple différence d’intitulé de poste alors que le travail effectué est de valeur égale
+- L’absence de réclamation salariale formulée par le salarié lors de son entretien annuel
+> Ancienneté, expérience ou diplôme utile au poste peuvent justifier un écart de rémunération s’ils sont objectifs et vérifiables. La libre négociation ou un intitulé différent pour un même travail ne suffit pas à couvrir un écart arbitraire.
+
+#08-10 2 P N63
+Un employeur attribue des titres-restaurant aux seuls salariés non-cadres, au motif de leur catégorie professionnelle. Que décide la jurisprudence ?
++ L’écart n’est pas justifié par la seule différence de catégorie professionnelle
+- L’écart est valable, car les cadres bénéficient en principe d’un salaire supérieur
+- L’écart est valable dès qu’il figure dans un engagement unilatéral écrit
+- L’écart est interdit uniquement s’il dépasse 10 % du salaire mensuel brut
+> Pour la jurisprudence, la différence de statut (cadre / non-cadre) ne constitue pas en soi une raison objective suffisante pour réserver un tel avantage à une seule catégorie.
+
+#08-11 2 C S16
+En matière d’égalité salariale entre femmes et hommes, quelle obligation spécifique pèse sur les entreprises d’au moins 50 salariés ?
++ Publier un index de l’égalité professionnelle
+- Négocier chaque trimestre une révision générale des salaires de base
+- Transmettre chaque mois les bulletins de paie individuels à l’inspecteur du travail
+- Fixer un salaire identique pour un même niveau hiérarchique sans part variable
+> Les entreprises d’au moins 50 salariés doivent publier un index de l’égalité professionnelle (en plus de l’obligation générale d’égalité pour un travail de valeur égale, art. L. 3221-2 s.).
+
+#08-12 2 D N62
+Comment la preuve fonctionne-t-elle devant le juge lorsqu’un salarié invoque une discrimination salariale ?
++ Le salarié présente des faits laissant supposer la discrimination, puis l’employeur justifie par des éléments objectifs
+- Le salarié doit prouver seul l’intention discriminatoire de son employeur, sans partage de la preuve
+- L’employeur est présumé fautif dès le dépôt de la requête, sans aucun élément à fournir par le salarié
+- Le juge saisit d’office l’inspecteur du travail qui tranche seul la réalité de la discrimination
+> Le régime probatoire se déroule en deux temps : le salarié apporte des indices factuels (par exemple un écart de salaire à poste égal), et l’employeur doit alors démontrer des justifications objectives étrangères à toute discrimination.
+
+#08-13 2 P S17
+Un employeur modifie seul la formule de calcul d’une prime sur objectifs prévue au contrat, sans baisser le salaire fixe. Est-ce licite ?
++ Non, le mode de calcul de la rémunération variable ne peut pas être modifié sans accord
+- Oui, car seule une baisse du salaire de base exige l’accord du salarié
+- Oui, si les nouveaux objectifs restent réalisables et communiqués par écrit
+- Non, sauf si le changement s’applique à toute l’équipe commerciale
+> Les primes sur objectifs font partie de la rémunération contractuelle : ni leur montant ni leur mode de calcul ne peuvent être modifiés unilatéralement par l’employeur.
+
+#08-14 1 C S16
+Quelle est la règle actuelle concernant le format du bulletin de paie remis au salarié ?
++ Il peut être dématérialisé, sauf opposition du salarié
+- Il doit toujours être remis sur papier, sans possibilité numérique
+- Il est dématérialisé de force, sans droit d’opposition du salarié
+- Il n’est obligatoire que dans les entreprises d’au moins 11 salariés
+> Le bulletin de paie est obligatoire à chaque versement dans toute entreprise. Il est remis sous forme électronique par défaut, mais le salarié garde le droit de s’y opposer pour obtenir un exemplaire papier.
+
+#08-15 2 D N64
+Un salarié soutient que son salaire d’octobre ne lui a jamais été payé, alors que l’employeur produit le bulletin de paie correspondant. Cela suffit-il à prouver le paiement ?
++ Non, le bulletin de paie ne suffit pas : l’employeur doit prouver le versement effectif
+- Oui, la remise du bulletin de paie crée une présomption irréfragable de paiement
+- Oui, sauf si le salarié a contesté son bulletin dans les 48 heures par lettre recommandée
+- Non, mais c’est au salarié de produire ses relevés bancaires pour prouver le non-paiement
+> Le bulletin de paie n’a valeur que de commencement de preuve : en cas de litige, l’employeur doit démontrer la réalité du paiement par des justificatifs comptables ou bancaires (virement, chèque encaissé).
+
+#08-16 2 C N64
+Jusqu’à quel plafond mensuel un salaire peut-il être payé en espèces ?
++ 1 500 €
+- 500 €
+- 1 000 €
+- 3 000 €
+> Le paiement en liquide n’est permis que jusqu’à 1 500 € par mois. Au-delà, le règlement par virement bancaire ou par chèque est obligatoire.
+
+#08-17 2 D S16,N62
+Lorsqu’un salarié a des dettes envers des tiers, quelle protection s’applique à la saisie sur salaire ?
++ Elle suit un barème de quotités saisissables et laisse toujours un minimum vital
+- Elle est totalement interdite : un salaire ne peut jamais faire l’objet d’une saisie
+- Elle peut porter sur la totalité du salaire net dès qu’un juge l’ordonne
+- Elle ne s’applique qu’aux primes, jamais au salaire de base mensuel
+> En raison du caractère alimentaire du salaire, seule une fraction peut être saisie selon un barème légal, en préservant une somme minimale équivalente au RSA forfaitaire.
+
+#08-18 2 M S17,N13
+Quels caractères doit réunir une prime versée par usage d’entreprise pour devenir obligatoire pour l’employeur ?
++ Être constante et fixe dans son mode de calcul
++ Être générale (toute l’entreprise ou une catégorie homogène)
+- Être inscrite dès l’origine dans le contrat de travail
+- Être validée chaque année par un vote des salariés
+> Un usage d’entreprise naît d’une pratique constante, générale et fixe. Il est par nature non écrit et ne nécessite ni clause contractuelle ni vote annuel.
+
+#08-19 1 C S17
+Dans quelles situations l’AGS intervient-elle pour avancer les sommes dues aux salariés ?
++ En cas de sauvegarde, redressement ou liquidation judiciaire de l’employeur
+- Dès qu’un employeur en bonne santé financière paie un salaire en retard
+- Uniquement lorsque l’employeur conteste une condamnation prud’homale
+- Pour tout salarié dont le contrat est rompu par rupture conventionnelle
+> L’AGS protège les salariés lorsque l’entreprise fait l’objet d’une procédure collective (sauvegarde, redressement ou liquidation judiciaire) et ne peut plus régler ses dettes salariales.
+
+#08-20 2 D S17
+Lorsqu’une entreprise est placée en procédure collective, qui établit et transmet les relevés de créances salariales à l’AGS ?
++ Le mandataire judiciaire ou le liquidateur
+- Chaque salarié concerné, par dossier individuel
+- Le comité social et économique de l’entreprise
+- L’inspecteur du travail du département
+> Le salarié n’a aucune démarche à faire auprès de l’AGS : c’est le mandataire judiciaire (ou le liquidateur) qui dresse le relevé des créances et le transmet à l’AGS.
+
+#08-21 2 M S17
+Quelles sommes peuvent être couvertes par la garantie de l’AGS en cas de défaillance de l’employeur de droit privé ?
++ Les salaires, primes et congés payés impayés
++ Les indemnités de rupture du contrat, pour les ruptures intervenues dans certains délais autour de la procédure
+- La fraction des créances qui dépasse les plafonds légaux de garantie applicables par salarié
+- Les rémunérations impayées des agents titulaires relevant de la fonction publique
+> L’AGS (financée par les employeurs de droit privé) couvre les créances salariales et les indemnités de rupture dans les délais prévus autour du jugement d’ouverture, mais toujours dans la limite de plafonds légaux par salarié.
+
+#08-22 2 P S17
+Un salarié constate que des heures supplémentaires impayées ont été oubliées sur le relevé de créances transmis à l’AGS. Quelle juridiction saisit-il pour contester ce relevé ?
++ Le conseil de prud’hommes
+- Le tribunal de commerce
+- Le tribunal administratif
+- Le tribunal correctionnel
+> Même si la procédure collective relève du tribunal de commerce, la contestation du relevé de créances salariales relève du conseil de prud’hommes.
+
+#08-23 2 D N60
+Selon le cours, dans laquelle de ces situations le salaire est-il maintenu ou indemnisé bien que la prestation de travail ne soit pas exécutée ?
++ Pendant les heures de délégation d’un représentant du personnel
+- Pendant une journée de participation à une grève
+- Pendant une mise à pied disciplinaire notifiée par l’employeur
+- Pendant une absence injustifiée d’une semaine
+> Le salaire est aussi la contrepartie de l’emploi (congés payés, heures de délégation assimilées à du travail, etc.). En revanche, la grève et la mise à pied disciplinaire suspendent la rémunération.
+
+#08-24 2 C N35,N61
+À partir de quel effectif la participation aux résultats de l’entreprise est-elle obligatoire ?
++ 50 salariés
+- 11 salariés
+- 20 salariés
+- 300 salariés
+> La participation aux résultats devient obligatoire à partir de 50 salariés (appréciés en droit positif sur cinq années civiles consécutives, art. L. 3322-2), au même seuil que le règlement intérieur et la personnalité juridique du CSE.
+
+#09-06 1 C S18
+À combien d’heures par an correspond la durée légale annuelle du travail en France ?
++ 1 607 heures
+- 1 516 heures
+- 1 820 heures
+- 2 000 heures
+> La durée légale est fixée à 35 heures par semaine, soit 1 607 heures par an, quelle que soit la taille de l’entreprise.
+
+#09-07 1 C S18,N67
+En règle générale, quelle est la durée quotidienne maximale de travail effectif ?
++ 10 heures
+- 8 heures
+- 12 heures
+- 13 heures
+> La durée quotidienne maximale de principe est de 10 heures (avec dérogations possibles jusqu’à 12 heures). Treize heures correspond à l’amplitude maximale (24 h moins 11 h de repos quotidien) et 8 heures concerne les mineurs.
+
+#09-08 2 C S18
+Dans la hiérarchie des normes en matière de durée du travail depuis 2016-2017, quel accord prime en principe pour fixer le contingent ou les majorations d’heures supplémentaires ?
++ L’accord d’entreprise prime sur l’accord de branche
+- L’accord de branche prime toujours sur l’accord d’entreprise
+- Le contrat individuel prime sur l’accord collectif applicable
+- Le règlement intérieur prime sur l’accord d’entreprise
+> Depuis 2016-2017, l’accord d’entreprise prime largement sur l’accord de branche en matière de durée du travail (contingent, majorations, aménagements), tout en respectant les planchers légaux impératifs.
+
+#09-09 3 C S18
+En cas de circonstances exceptionnelles, jusqu’à quel plafond hebdomadaire l’inspecteur du travail peut-il autoriser un dépassement après avis du CSE ?
++ 60 heures par semaine
+- 50 heures par semaine
+- 54 heures par semaine
+- 72 heures par semaine
+> Avec l’autorisation de l’inspecteur du travail après avis du CSE, la durée hebdomadaire peut exceptionnellement monter jusqu’à 60 heures maximum.
+
+#09-10 2 P S19
+Un salarié propose à son employeur de renoncer à ses deux semaines de congés payés contre une prime équivalente, alors que son contrat continue. L’employeur peut-il accepter ?
++ Non, les congés doivent être pris et ne sont remplacés par une indemnité qu’à la rupture du contrat
+- Oui, si le salarié formule sa renonciation par écrit devant deux témoins
+- Oui, à condition que le salarié conserve au moins cinq jours ouvrables de repos
+- Non, sauf si l’entreprise emploie moins de vingt salariés en période de forte activité
+> Le droit aux congés payés est d’ordre public : en cours de contrat, les congés doivent être pris effectivement et ne peuvent pas être remplacés par une indemnité. L’indemnité compensatrice n’intervient qu’en fin de contrat.
+
+#09-11 2 C S18
+Sans accord collectif prévoyant un autre taux, quelle majoration s’applique aux heures supplémentaires à partir de la 44e heure hebdomadaire ?
++ 50 %
+- 10 %
+- 25 %
+- 35 %
+> Les huit premières heures supplémentaires (de la 36e à la 43e) sont majorées de 25 %, puis les suivantes (à partir de la 44e) de 50 %. Le plancher conventionnel est de 10 %.
+
+#09-12 2 C S18
+À défaut d’accord collectif, quel est le contingent annuel d’heures supplémentaires par salarié ?
++ 220 heures
+- 110 heures
+- 180 heures
+- 300 heures
+> Sans accord collectif, le contingent légal est de 220 heures par an et par salarié (contre 110 heures initialement sous les lois Aubry).
+
+#09-13 3 D S18
+Au-delà du contingent annuel, quelle contrepartie obligatoire en repos (COR) ouvrent les heures supplémentaires selon la taille de l’entreprise ?
++ 50 % dans les entreprises de 20 salariés au plus, et 100 % au-delà de 20 salariés
+- 25 % dans les entreprises de 20 salariés au plus, et 50 % au-delà de 20 salariés
+- 50 % dans les entreprises de 50 salariés au plus, et 100 % au-delà de 50 salariés
+- 100 % dans toutes les entreprises, quelle que soit leur taille
+> La contrepartie obligatoire en repos s’ajoute à la majoration salariale dès que le contingent annuel est dépassé : 50 % jusqu’à 20 salariés, 100 % au-dessus de 20 salariés.
+
+#09-14 2 C S18
+Sauf accord collectif prévoyant un plafond inférieur, à combien de jours par an est plafonné le forfait en jours ?
++ 218 jours par an
+- 180 jours par an
+- 200 jours par an
+- 235 jours par an
+> Le forfait annuel en jours est plafonné par défaut à 218 jours travaillés par an (sauf accord contraire).
+
+#09-15 2 M S17,N69
+Quelles conditions cumulatives exige la mise en place d’une convention de forfait annuel (en heures ou en jours) ?
++ Un accord collectif (d’entreprise ou de branche) qui en prévoit le principe
++ Une convention individuelle écrite signée avec le salarié
+- Une autorisation préalable de l’inspecteur du travail
+- Une ancienneté minimale de deux ans du salarié dans l’entreprise
+> Un forfait annuel ne peut pas résulter d’une décision unilatérale : il exige à la fois un accord collectif l’autorisant et une convention individuelle écrite.
+
+#09-16 2 D S18
+Parmi ces catégories de salariés, laquelle n’est pas soumise aux règles légales sur les horaires et les repos ?
++ Les cadres dirigeants
+- Tous les cadres au forfait en jours
+- Les agents de maîtrise travaillant en équipe
+- Les salariés en télétravail à temps plein
+> Seuls les cadres dirigeants échappent à la réglementation de la durée du travail. Les cadres au forfait jours restent soumis aux règles sur les repos quotidien et hebdomadaire et au suivi de la charge de travail.
+
+#09-17 2 C S18
+Sauf dérogations prévues par la loi ou un accord, quelle est la durée minimale hebdomadaire d’un contrat à temps partiel ?
++ 24 heures par semaine
+- 15 heures par semaine
+- 17,5 heures par semaine
+- 20 heures par semaine
+> Le plancher légal du temps partiel est fixé à 24 heures par semaine, avec des dérogations possibles (par exemple à la demande écrite du salarié ou par accord de branche).
+
+#09-18 2 C S18
+Sauf dérogation de l’inspecteur du travail, quelles sont les durées maximales quotidienne et hebdomadaire pour un salarié mineur ?
++ 8 heures par jour et 35 heures par semaine
+- 7 heures par jour et 30 heures par semaine
+- 10 heures par jour et 40 heures par semaine
+- 9 heures par jour et 39 heures par semaine
+> Les règles sont plus protectrices pour les mineurs : 8 heures par jour et 35 heures par semaine au maximum, contre 10 heures et 48 heures pour les majeurs.
+
+#09-19 3 P S19
+Un salarié pose un jour de congé payé dans sa semaine, puis travaille davantage les autres jours : la somme du jour de congé et des heures travaillées dépasse 35 heures, sans atteindre 35 heures de travail effectif. Selon l’arrêt du 10 septembre 2025, peut-il obtenir des heures supplémentaires ?
++ Oui, la prise d’un congé payé ne l’empêche plus d’obtenir le paiement d’heures supplémentaires
+- Non, seules les heures au-delà de 35 heures de travail effectif comptent toujours
+- Non, un jour de congé payé neutralise automatiquement toute majoration sur la semaine
+- Oui, mais uniquement si le salarié a au moins cinq ans d’ancienneté
+> Par un arrêt du 10 septembre 2025 (n° 23-14.455), la chambre sociale a jugé que le salarié peut obtenir le paiement d’heures supplémentaires même si un congé payé l’a empêché d’atteindre 35 heures de travail effectif.
+
+#09-20 2 D N65,N66
+Lequel de ces temps constitue du temps de travail effectif ?
++ Le déplacement d’un technicien entre deux chantiers au cours de sa journée de travail
+- Le trajet habituel entre le domicile du salarié et son lieu de travail fixe
+- Le temps d’attente à domicile d’un salarié placé d’astreinte sans appel
+- La pause déjeuner libre du salarié prise en dehors de l’entreprise
+> Les déplacements entre deux lieux d’intervention pendant la journée sont du travail effectif. À l’inverse, le trajet domicile-travail habituel, l’attente d’astreinte (qui ouvre une contrepartie) et la pause libre ne sont pas du travail effectif.
+
+#09-21 2 D N66
+Comment distingue-t-on le temps d’attente et le temps d’intervention pendant une astreinte ?
++ L’attente ouvre droit à une contrepartie (financière ou en repos), et l’intervention est du travail effectif
+- L’attente et l’intervention sont toutes les deux comptées intégralement en travail effectif
+- Ni l’attente ni l’intervention ne sont du travail effectif, seule une prime forfaitaire est due
+- L’attente n’ouvre droit à aucune contrepartie tant que le salarié n’est pas appelé
+> Pendant l’astreinte, le salarié reste joignable sans être sur le lieu de travail : cette contrainte exige une contrepartie (prime ou repos). Dès qu’il intervient, la durée d’intervention bascule en travail effectif.
+
+#09-22 2 P S18,N67
+Un salarié cumule deux contrats à temps partiel de 20 heures par semaine chez deux employeurs différents, sans clause d’exclusivité. Ce cumul respecte-t-il les plafonds légaux de durée du travail ?
++ Oui, car le total de 40 heures respecte les plafonds de 48 heures par semaine et 44 heures en moyenne sur 12 semaines
+- Non, car tout cumul de deux contrats de travail est interdit dès qu’il dépasse 35 heures
+- Non, car un salarié ne peut jamais conclure de contrat de travail avec deux employeurs à la fois
+- Oui, mais uniquement si les deux employeurs appartiennent à la même branche professionnelle
+> Le cumul d’emplois est licite tant qu’il respecte les durées maximales de travail (48 heures sur une semaine et 44 heures en moyenne sur 12 semaines) et l’obligation de loyauté. Cumuler deux temps pleins (70 heures) est en revanche illégal.
+
+#09-23 2 D N55,N56,N69
+Quelle règle distingue les heures complémentaires des heures supplémentaires ?
++ Elles concernent les salariés à temps partiel et ne peuvent pas porter la durée au niveau légal de 35 heures
+- Elles concernent tous les salariés à temps plein qui dépassent le contingent de 220 heures
+- Elles sont toujours plafonnées à 13 heures par semaine, quel que soit le contrat
+- Elles ne donnent lieu à aucune limite légale dès lors que le salarié les accepte
+> Les heures complémentaires s’appliquent uniquement au temps partiel (plafond légal de 10 %, jusqu’au tiers par accord collectif) et ne peuvent jamais faire atteindre la durée légale de 35 heures.
+
+#09-24 1 C S19
+Sauf accord collectif différent, quelle est la période légale de référence pour acquérir ses congés payés ?
++ Du 1er juin de l’année précédente au 31 mai de l’année en cours
+- Du 1er janvier au 31 décembre de chaque année civile
+- Du 1er septembre au 31 août de l’année suivante
+- De la date anniversaire d’embauche à la date suivante
+> Par défaut, la période de référence court du 1er juin au 31 mai (une convention collective ou un accord d’entreprise peut toutefois fixer une autre période, comme l’année civile).
+
+#09-25 2 C S19
+Depuis la réforme d’avril 2024, quelle est la durée du délai de report spécifique des congés payés non pris à cause d’un arrêt maladie ?
++ 15 mois
+- 6 mois
+- 12 mois
+- 24 mois
+> La réforme du 24 avril 2024 prévoit un délai de report spécifique de 15 mois pour les congés payés que le salarié n’a pas pu prendre en raison d’un arrêt maladie.
+
+#09-26 2 D S19
+Comment est calculée l’indemnité de congés payés versée au salarié ?
++ Par la règle la plus favorable entre le maintien du salaire et le dixième de la rémunération brute
+- Par la règle du dixième de la rémunération brute annuelle, sans autre comparaison
+- Par le maintien du salaire de base hors primes variables, au choix de l’employeur
+- Par un barème forfaitaire journalier fixé chaque année par décret selon l’ancienneté
+> L’employeur doit comparer les deux calculs (maintien du salaire habituel et 1/10e de la rémunération brute de la période de référence) et appliquer le plus avantageux pour le salarié.
+
+#10-02 1 C S20,N72
+De quelle directive européenne découlent les articles L. 4121-1 et suivants du Code du travail sur la santé et la sécurité ?
++ La directive du 12 juin 1989
+- La directive du 23 novembre 1993
+- La directive du 10 mai 2023
+- La directive (UE) 2024/2831
+> La directive-cadre du 12 juin 1989 fonde l’obligation générale de prévention. Celle de 1993 porte sur le temps de travail, celle de 2023 sur la transparence salariale et celle de 2024 sur les plateformes.
+
+#10-03 2 C S20
+Dans quelles entreprises le DUERP est-il obligatoire, et à partir de quel effectif doit-il être mis à jour au moins une fois par an ?
++ Obligatoire dès le 1er salarié ; mise à jour annuelle obligatoire à partir de 11 salariés
+- Obligatoire à partir de 11 salariés ; mise à jour annuelle obligatoire à partir de 50 salariés
+- Obligatoire à partir de 50 salariés ; mise à jour annuelle obligatoire à partir de 300 salariés
+- Obligatoire dès le 1er salarié ; mise à jour obligatoire uniquement après un accident
+> Tout employeur doit rédiger un DUERP dès le premier salarié. La mise à jour au moins annuelle est obligatoire à partir de 11 salariés.
+
+#10-04 2 C S20
+Quelle durée de conservation du DUERP a été instaurée par la loi du 2 août 2021 ?
++ 40 ans
+- 5 ans
+- 10 ans
+- 20 ans
+> La loi du 2 août 2021 a renforcé le DUERP et porté sa durée de conservation à 40 ans afin d’assurer la traçabilité des expositions professionnelles.
+
+#10-05 2 C S20
+À partir de quel effectif l’employeur doit-il adosser le DUERP à un programme annuel de prévention ?
++ 50 salariés
+- 11 salariés
+- 20 salariés
+- 300 salariés
+> Dans les entreprises d’au moins 50 salariés, le DUERP débouche sur un programme annuel de prévention des risques professionnels et d’amélioration des conditions de travail.
+
+#10-06 2 M S20
+Parmi les principes généraux de prévention posés par le Code du travail, quelles règles s’imposent à l’employeur ?
++ Combattre les risques à la source et adapter le travail à l’humain
++ Privilégier la protection collective sur la protection individuelle
+- Privilégier les équipements individuels avant toute mesure collective
+- Confier l’évaluation des risques uniquement aux salariés volontaires
+> Les grands principes incluent d’éviter les risques, évaluer ceux qui ne peuvent être évités, les combattre à la source, adapter le travail à l’homme et donner la priorité aux mesures collectives sur les protections individuelles.
+
+#10-07 2 C S20
+Dans le suivi assuré par les services de prévention et de santé au travail (SPST), à quel âge intervient la visite médicale de mi-carrière ?
++ À 45 ans
+- À 35 ans
+- À 50 ans
+- À 60 ans
+> Le suivi médical comprend notamment la visite d’information et de prévention à l’embauche, le suivi adapté, la visite de mi-carrière à 45 ans et les visites de reprise après certaines absences.
+
+#10-08 2 P S20,N73
+Un salarié a un motif raisonnable de penser qu’une situation présente un danger grave et imminent pour sa vie ou sa santé ; il alerte son employeur et quitte son poste. Quel est l’effet sur son contrat et sa rémunération ?
++ Il exerce son droit de retrait : le contrat n’est pas suspendu et son salaire reste dû
+- Il commet un abandon de poste tant que l’inspecteur du travail n’a pas validé le danger
+- Son contrat est suspendu sans salaire jusqu’à la réparation complète de la machine
+- Il doit d’abord obtenir un vote majoritaire du CSE avant de quitter son poste
+> Le salarié dispose d’un droit d’alerte et de retrait lorsqu’il a un motif raisonnable de penser être face à un danger grave et imminent (art. L. 4131-1 et L. 4131-3). Ce retrait n’entraîne ni sanction ni retenue de salaire.
+
+#10-09 2 C S20
+À partir de quel effectif la commission santé, sécurité et conditions de travail (CSSCT) est-elle en principe obligatoire au sein du CSE ?
++ 300 salariés
+- 11 salariés
+- 50 salariés
+- 100 salariés
+> Le seuil légal général rendant la CSSCT obligatoire au sein du CSE est de 300 salariés (en dessous, elle peut aussi être exigée dans certains sites à risques particuliers ou par l’inspecteur du travail).
+
+#10-10 1 C S20
+Dans quel délai l’employeur doit-il déclarer un accident du travail ?
++ Sous 48 heures
+- Sous 24 heures
+- Sous 8 jours
+- Sous 15 jours
+> L’employeur dispose de 48 heures (hors dimanches et jours fériés) pour déclarer un accident du travail auprès de la caisse de Sécurité sociale.
+
+#10-11 2 C S20
+Comment est financée la branche accidents du travail et maladies professionnelles (AT-MP) de la Sécurité sociale ?
++ Par les cotisations patronales
+- Par des cotisations salariales uniquement
+- À parts égales entre salariés et employeurs
+- Par un prélèvement direct sur la TVA
+> La branche AT-MP est financée par les cotisations patronales, afin notamment d’inciter les employeurs à la prévention.
+
+#10-12 2 D S20
+Une maladie professionnelle ne figure pas dans les tableaux officiels de la Sécurité sociale. Peut-elle quand même être reconnue ?
++ Oui, au cas par cas par un comité régional
+- Non, seuls les tableaux officiels ouvrent droit à reconnaissance
+- Oui, mais uniquement sur décision directe de l’employeur
+- Non, sauf si le salarié a plus de vingt ans d’ancienneté
+> Lorsqu’une affection n’entre pas dans les tableaux officiels (ou ne remplit pas toutes leurs conditions), elle peut être reconnue au cas par cas par un comité régional de reconnaissance.
+
+#10-13 2 D S20,N73
+Quelle conséquence indemnitaire entraîne la reconnaissance de la faute inexcusable de l’employeur après un accident du travail ?
++ Une majoration des indemnités et la réparation de préjudices au-delà du forfait légal
+- L’annulation de toute prise en charge par la branche AT-MP de la Sécurité sociale
+- Le versement d’une amende pénale reversée directement au salarié blessé
+- La simple application de l’indemnisation forfaitaire prévue par la loi de 1898
+> L’indemnisation de droit commun d’un accident du travail est forfaitaire. La faute inexcusable de l’employeur permet d’obtenir une majoration de la rente et une réparation complémentaire des préjudices subis.
+
+#10-14 2 D N72
+Quelle particularité caractérise le délit pénal de risque causé à autrui (art. 223-1 du Code pénal) en santé et sécurité au travail ?
++ C’est une infraction formelle : elle peut être punie même sans accident ni dommage effectif
+- Il exige la preuve d’un décès ou d’une incapacité permanente du salarié
+- Il ne s’applique qu’aux personnes morales, jamais au chef d’entreprise
+- Il relève de la compétence exclusive du conseil de prud’hommes
+> Le délit de mise en danger d’autrui est une infraction formelle : exposer directement autrui à un risque immédiat suffit, sans qu’un accident soit nécessaire. Il relève du juge pénal.
+
+#10-15 2 D N73
+Quelle différence oppose l’obligation de sécurité du salarié à celle de l’employeur ?
++ Le salarié a une obligation de moyens simple, l’employeur une obligation de moyens renforcée
+- Le salarié a une obligation de résultat, l’employeur une obligation de moyens simple
+- Le salarié n’a aucune obligation légale en matière de sécurité, seul l’employeur répond
+- Les deux parties sont tenues exactement de la même obligation de résultat absolue
+> L’employeur supporte une obligation de moyens renforcée (arrêt Air France, 2015). Le salarié doit prendre soin de sa sécurité et de celle des autres selon sa formation et ses possibilités (obligation de moyens simple).
+
+#10-16 2 D N30
+Selon l’article L. 1153-1 du Code du travail, qu’est-ce qui caractérise le harcèlement sexuel ?
++ Des propos ou comportements sexuels répétés, ou une pression grave même unique visant un acte sexuel
+- Uniquement des actes répétés sur au moins trois mois, jamais un fait isolé
+- Tout acte isolé, même sans pression grave ni lien avec un acte de nature sexuelle
+- Uniquement des violences physiques commises par un supérieur hiérarchique
+> L’article L. 1153-1 retient deux formes : des propos ou comportements à connotation sexuelle répétés, ou une pression grave même non répétée dans le but d’obtenir un acte de nature sexuelle. (Attention : tes notes p. 73 résument à tort « un seul acte suffit », la bonne définition est p. 30.)
