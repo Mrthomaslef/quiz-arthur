@@ -1,0 +1,19 @@
+{
+  "partiel": false,
+  "annonce": "30 questions pour commencer, 300 au total aujourd’hui.",
+  "matieres": [
+    { "id": "droit-social", "prefixe": "ds", "nom": "Droit social", "themes": [
+      { "id": "t1", "no": 1, "nom": "Notion et histoire du droit social" },
+      { "id": "t2", "no": 2, "nom": "Sources du droit du travail" },
+      { "id": "t3", "no": 3, "nom": "Inspection du travail et juges" },
+      { "id": "t4", "no": 4, "nom": "Le recrutement" },
+      { "id": "t5", "no": 5, "nom": "Définition du contrat de travail" },
+      { "id": "t6", "no": 6, "nom": "Pouvoirs de l’employeur" },
+      { "id": "t7", "no": 7, "nom": "Choix du contrat et clauses" },
+      { "id": "t8", "no": 8, "nom": "La rémunération" },
+      { "id": "t9", "no": 9, "nom": "Temps de travail et congés" },
+      { "id": "t10", "no": 10, "nom": "Santé et sécurité au travail" },
+      { "id": "t11", "no": 11, "nom": "Libertés fondamentales" }
+    ] }
+  ]
+}

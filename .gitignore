@@ -1,0 +1,7 @@
+sources/
+*.pdf
+.DS_Store
+CONTROLE.md
+essais/captures/
+node_modules/
+prive/

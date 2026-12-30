@@ -1,0 +1,12 @@
+{
+ "version": "b4dbcefb",
+ "partiel": false,
+ "annonce": "30 questions pour commencer, 300 au total aujourd’hui.",
+ "matieres": [
+  {
+   "id": "droit-social",
+   "nom": "Droit social",
+   "fichier": "droit-social.json"
+  }
+ ]
+}

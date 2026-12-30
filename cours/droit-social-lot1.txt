@@ -1,0 +1,241 @@
+@lot 1
+
+#05-01 1 C S1
+Quels sont les trois éléments constitutifs du contrat de travail ?
++ Une prestation de travail, une rémunération et un lien de subordination juridique
+- Une prestation de travail, un écrit signé et un lien de subordination juridique
+- Une prestation de travail, une rémunération et une durée fixée à l’avance
+- Une rémunération, un lieu de travail imposé et une dépendance économique
+> La jurisprudence exige ces trois éléments cumulés. L’écrit n’en fait pas partie : un CDI à temps plein peut exister sans contrat écrit. La dépendance économique ne suffit pas non plus.
+
+#05-02 1 C S2
+Quel arrêt donne la formulation de référence du lien de subordination ?
++ L’arrêt Société générale du 13 novembre 1996
+- L’arrêt Labbane du 19 décembre 2000
+- L’arrêt Take Eat Easy du 28 novembre 2018
+- L’arrêt Uber du 4 mars 2020
+> L’arrêt Société générale définit la subordination par le pouvoir de donner des ordres, d’en contrôler l’exécution et de sanctionner. Labbane porte sur la volonté des parties ; Take Eat Easy et Uber appliquent la définition aux plateformes.
+
+#05-03 2 D S1
+Un consultant réalise 90 % de son chiffre d’affaires avec un seul client, mais organise librement son travail et ne reçoit aucun ordre. Que peut-on en dire ?
++ Il est économiquement dépendant, sans être juridiquement subordonné
+- Il est salarié, car un seul client lui fournit presque tous ses revenus
+- Il est juridiquement subordonné, sauf si son contrat prévoit le contraire
+- Il est salarié, à condition d’avoir travaillé ainsi pendant plus d’un an
+> La subordination juridique suppose des ordres, un contrôle et un pouvoir de sanction. Dépendre d’un client pour ses revenus est une dépendance économique, qui ne crée pas à elle seule un contrat de travail.
+
+#05-04 2 P S2
+Un livreur a signé un « contrat de prestation de services ». La plateforme le suit par géolocalisation et peut le sanctionner. Comment le juge raisonne-t-il ?
++ Il regarde les conditions réelles du travail et peut requalifier en contrat de travail
+- Il s’en tient au contrat signé, sauf si les deux parties l’ont mal rédigé
+- Il exige d’abord que le livreur annule son immatriculation d’indépendant
+- Il retient le salariat du seul fait qu’une plateforme organise les livraisons
+> Seules comptent les conditions réelles d’exercice, pas l’étiquette du contrat. La géolocalisation et les sanctions ont conduit à requalifier un coursier de Take Eat Easy en 2018. Rien d’automatique pour autant : le juge examine les faits.
+
+#05-05 2 C S3
+Quelle est la portée de la présomption de non-salariat qui vise les personnes immatriculées, dont les auto-entrepreneurs ?
++ Elle est simple : elle tombe si un lien de subordination permanente est prouvé
+- Elle est irréfragable : l’immatriculation interdit toute requalification en salariat
+- Elle est simple : elle tombe dès que la personne demande à être salariée
+- Elle est irréfragable, sauf accord écrit entre les deux parties au contrat
+> L’article L. 8221-6 pose une présomption simple. Il faut prouver un lien de subordination permanente avec le donneur d’ordre ; une simple demande ne suffit pas.
+
+#06-01 1 C S5
+Quels sont les trois pouvoirs que le droit du travail reconnaît à l’employeur ?
++ Les pouvoirs de direction, réglementaire et disciplinaire
+- Les pouvoirs de direction, de police et juridictionnel
+- Les pouvoirs de gestion, de négociation et de licenciement
+- Les pouvoirs réglementaire, disciplinaire et de représentation
+> Diriger l’entreprise, fixer des règles générales et sanctionner les manquements : ces trois pouvoirs découlent du contrat de travail. Le licenciement pour faute n’est pas un pouvoir à part, il relève du pouvoir disciplinaire.
+
+#06-02 1 C S7
+À partir de quel effectif le règlement intérieur est-il obligatoire ?
++ 50 salariés
+- 11 salariés
+- 20 salariés
+- 300 salariés
+> Le règlement intérieur est obligatoire à partir de 50 salariés (art. L. 1311-2). En dessous, il reste facultatif. Le seuil de 20 salariés est l’ancienne règle.
+
+#06-03 2 D S6
+Lequel de ces changements exige l’accord du salarié ?
++ Une baisse de sa rémunération contractuelle
+- Un changement des outils mis à sa disposition
+- Une mutation dans le même secteur géographique
+- Une nouvelle répartition des tâches à qualification égale
+> La rémunération fait partie du socle contractuel : la modifier demande l’accord du salarié. Les autres exemples sont de simples changements des conditions de travail, qui relèvent du pouvoir de direction.
+
+#06-04 2 P S6
+L’employeur décale d’une heure la journée d’une employée, qui refuse sans raison particulière. Son contrat ne fixe pas ses horaires. Quelle est la conséquence ?
++ Son refus peut être fautif, car il s’agit d’un changement des conditions de travail
+- Son refus ne peut pas être fautif, car toute modification d’horaires exige son accord
+- Son contrat est rompu aussitôt, car refuser un ordre équivaut à une démission
+- Son refus est sans effet, car l’employeur devait d’abord saisir l’inspection du travail
+> Un ajustement dans la même plage de la journée relève du pouvoir de direction : l’accord du salarié n’est pas requis. Le refus peut donc être une faute, mais il ne vaut jamais démission automatique.
+
+#06-05 1 C S8
+Dans quel délai l’employeur doit-il engager des poursuites disciplinaires après avoir eu connaissance d’un fait fautif ?
++ Deux mois
+- Quinze jours
+- Un mois
+- Trois ans
+> Au-delà de deux mois à partir du jour où l’employeur a connaissance du fait, il ne peut plus le sanctionner (art. L. 1332-4). Trois ans, c’est l’ancienneté maximale d’une sanction que l’on peut encore rappeler. Un mois, c’est le délai maximal après l’entretien.
+
+#06-06 3 P S8
+Après un retard, une entreprise retient 50 € sur le salaire d’un ouvrier « à titre d’amende », en plus des minutes non travaillées. Cette retenue est-elle valable ?
++ Non, les sanctions pécuniaires sont interdites, même en cas de faute réelle
+- Oui, si l’amende est prévue par le règlement intérieur de l’entreprise
+- Oui, si l’amende reste proportionnée à la gravité du retard constaté
+- Non, sauf si le salarié a d’abord été reçu à un entretien préalable
+> Les amendes et autres sanctions pécuniaires sont prohibées (art. L. 1331-2). Ni le règlement intérieur, ni la proportionnalité, ni un entretien ne peuvent les rendre valables. Ne pas payer les minutes non travaillées reste possible.
+
+#06-07 3 D S8
+Pour laquelle de ces sanctions l’entretien préalable n’est-il pas obligatoire ?
++ Un avertissement
+- Une mise à pied disciplinaire
+- Une rétrogradation
+- Une mutation disciplinaire
+> L’avertissement demande seulement une notification écrite et motivée. Les trois autres touchent la présence, la fonction, la carrière ou la rémunération du salarié : il faut alors une convocation et un entretien.
+
+#07-01 1 C S11
+Quel est le contrat de travail de droit commun en France ?
++ Le contrat à durée indéterminée
+- Le contrat à durée déterminée
+- Le contrat de travail temporaire
+- Le contrat à temps partiel
+> Le CDI est la règle. Le CDD et l’intérim sont des exceptions, réservées à des cas précis. Le temps partiel n’est pas un autre type de contrat : il peut être un CDI ou un CDD.
+
+#07-02 2 P S11
+Une entreprise veut recruter en CDD pour remplacer un salarié en grève. Le peut-elle ?
++ Non, ce motif de recours est interdit
+- Oui, car le salarié gréviste est absent
+- Oui, avec l’accord préalable du CSE
+- Non, sauf si la grève dure plus d’un mois
+> Remplacer un salarié absent est un motif valable de CDD, mais la loi exclut expressément le remplacement d’un gréviste. Aucun avis du CSE ni aucune durée de grève n’y change rien.
+
+#07-03 1 C S11
+Dans quel délai le CDD écrit doit-il être remis au salarié ?
++ Dans les 2 jours ouvrables suivant l’embauche
+- Dans les 8 jours suivant l’embauche
+- Dans les 15 jours suivant l’embauche
+- Avant la fin de la période d’essai
+> Le CDD est obligatoirement écrit et remis dans les 2 jours ouvrables qui suivent l’embauche. Sans écrit, le salarié peut demander la requalification en CDI.
+
+#07-04 2 C S11
+Quelle est la durée de la période d’essai d’un cadre en CDI, hors renouvellement ?
++ 4 mois
+- 2 mois
+- 3 mois
+- 8 mois
+> L’essai dure 2 mois pour les ouvriers et employés, 3 mois pour les techniciens et agents de maîtrise, 4 mois pour les cadres. Huit mois est la durée totale maximale pour un cadre, renouvellement compris.
+
+#07-05 2 D S6,S12
+Dans l’intérim, qui est l’employeur du salarié ?
++ L’entreprise de travail temporaire
+- L’entreprise utilisatrice
+- Les deux entreprises à la fois
+- L’entreprise utilisatrice après 18 mois
+> L’entreprise de travail temporaire signe le contrat de mission : c’est elle l’employeur. L’entreprise utilisatrice dirige le travail et partage certaines responsabilités, notamment en santé et sécurité, sans être l’employeur.
+
+#07-06 2 M S13,S14
+Quelles conditions sont exigées pour qu’une clause de non-concurrence soit valable ?
++ Être limitée dans le temps et dans l’espace
++ Prévoir une contrepartie financière
+- Prévoir une contrepartie réduite en cas de faute grave
+- Être confirmée par écrit au moment de la rupture
+> La clause doit aussi protéger les intérêts légitimes de l’entreprise et tenir compte des spécificités de l’emploi. La contrepartie ne peut pas être réduite selon le motif de la rupture, et aucune confirmation n’est exigée au départ du salarié.
+
+#07-07 3 P S15
+Une clause de mobilité autorise l’employeur à étendre lui-même sa zone géographique « selon les besoins de l’entreprise ». Le salarié refuse sa mutation. Qu’en penser ?
++ La clause est nulle, donc le refus du salarié n’est pas fautif
+- La clause est valable, donc le refus justifie un licenciement
+- La clause est valable si l’employeur respecte un délai de prévenance
+- La clause est nulle, mais le refus reste une faute du salarié
+> La zone doit être définie précisément dès le départ : une clause que l’employeur peut étendre seul est nulle (Cass. soc., 7 juin 2006). Sans clause valable, refuser la mutation prévue par cette clause n’est pas une faute.
+
+#08-01 1 C S16
+Quelle majoration minimale s’applique, sans accord collectif, aux huit premières heures supplémentaires de la semaine ?
++ 25 %
+- 10 %
+- 20 %
+- 50 %
+> Les 8 premières heures sont majorées de 25 %, les suivantes de 50 %. Le taux de 10 % est le plancher qu’un accord collectif ne peut pas franchir.
+
+#08-02 2 C S16
+En combien de temps se prescrit l’action en paiement du salaire ?
++ 3 ans
+- 1 an
+- 2 ans
+- 5 ans
+> L’action en paiement du salaire se prescrit par 3 ans (art. L. 3245-1). Ne la confonds pas avec les actions sur l’exécution du contrat (2 ans), sur la rupture (1 an) ou pour discrimination (5 ans).
+
+#08-03 2 D S16
+Lequel de ces versements n’est pas du salaire ?
++ Le remboursement de frais professionnels
+- La prime d’ancienneté
+- La commission sur les ventes
+- L’avantage en nature logement
+> Le remboursement de frais compense une dépense faite pour le travail : ce n’est pas du salaire. Les primes, les commissions et les avantages en nature sont, eux, des compléments de salaire.
+
+#08-04 2 C S17
+Qui finance l’AGS, qui garantit les salaires quand l’employeur est en difficulté ?
++ Les employeurs, par une cotisation patronale obligatoire
+- Les salariés, par une cotisation prélevée sur leur paie
+- L’État, par une dotation inscrite au budget chaque année
+- Les employeurs et les salariés, chacun pour la moitié
+> Seuls les employeurs de droit privé cotisent. Les salariés ne paient rien, et l’AGS n’est pas financée par de l’argent public.
+
+#09-01 1 C S18
+Quelle est la durée légale hebdomadaire du travail ?
++ 35 heures
+- 39 heures
+- 44 heures
+- 48 heures
+> La durée légale est de 35 heures : c’est le seuil des heures supplémentaires, pas un plafond. Le maximum est de 48 heures sur une semaine et de 44 heures en moyenne sur 12 semaines. Quant aux 39 heures, c’était la durée légale avant les lois Aubry.
+
+#09-02 1 C S18
+Quelle est la durée minimale du repos quotidien ?
++ 11 heures consécutives
+- 9 heures consécutives
+- 24 heures consécutives
+- 35 heures consécutives
+> Le repos quotidien est de 11 heures consécutives au moins. Le repos hebdomadaire est de 35 heures : 24 heures auxquelles s’ajoutent les 11 heures du repos quotidien.
+
+#09-03 1 C S18
+Le travail d’un salarié atteint six heures consécutives. Quelle pause minimale est obligatoire ?
++ 20 minutes
+- 10 minutes
+- 30 minutes
+- 45 minutes
+> Dès que le travail atteint six heures consécutives, une pause d’au moins 20 minutes est obligatoire. La loi ne fixe pas plus : une convention collective peut être plus généreuse.
+
+#09-04 1 C S19
+Combien de jours ouvrables de congés payés un salarié acquiert-il par mois de travail effectif ?
++ 2,5 jours
+- 2 jours
+- 3 jours
+- 1,5 jour
+> 2,5 jours par mois donnent 30 jours ouvrables, soit 5 semaines, pour une année complète. Le rythme de 2 jours par mois concerne les périodes d’arrêt maladie d’origine non professionnelle.
+
+#09-05 3 P S19
+En octobre 2026, une salariée est en arrêt un mois entier pour une maladie sans lien avec son travail. Acquiert-elle des congés payés pour ce mois ?
++ Oui, 2 jours ouvrables
+- Oui, 2,5 jours ouvrables
+- Non, car un arrêt maladie n’ouvre pas droit à congés
+- Non, sauf si son employeur maintient son salaire
+> Depuis le 24 avril 2024, un arrêt pour maladie non professionnelle fait aussi acquérir des congés, au rythme de 2 jours ouvrables par mois. Les 2,5 jours valent pour le travail effectif.
+
+#10-01 2 C S20
+Depuis l’arrêt Air France de 2015, comment qualifie-t-on l’obligation de sécurité de l’employeur ?
++ Une obligation de moyens renforcée
+- Une obligation de résultat
+- Une obligation de moyens simple
+- Une simple obligation d’information
+> L’employeur peut écarter sa responsabilité s’il prouve avoir pris toutes les mesures de prévention prévues par la loi. L’obligation de résultat correspond à la position antérieure de la Cour de cassation.
+
+#11-01 2 D S21
+Quelle double condition l’article L. 1121-1 du Code du travail pose-t-il pour restreindre une liberté du salarié ?
++ Une restriction justifiée par la nature de la tâche et proportionnée au but recherché
+- Une restriction inscrite au contrat et acceptée par écrit par chaque salarié concerné
+- Une restriction approuvée par le CSE et validée ensuite par l’inspection du travail
+- Une restriction prévue par la loi et limitée à la durée du contrat de travail
+> Justification et proportionnalité : ce double test sert de fil conducteur au juge. L’accord du salarié ou l’avis du CSE ne suffisent pas à rendre valable une atteinte excessive.
