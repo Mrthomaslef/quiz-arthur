@@ -1,0 +1,409 @@
+@lot 3
+
+#06-29 2 C S5
+Quel double fondement le support reconnaît-il aux pouvoirs de l’employeur ?
++ Un fondement contractuel et un fondement économique
+- Un fondement légal exclusif et un fondement pénal
+- Un fondement coutumier et un fondement administratif
+- Un fondement syndical et un fondement conventionnel
+> Le fondement est contractuel (le salarié accepte la subordination) et économique (l’employeur assume le risque de l’entreprise au titre de la liberté d’entreprendre). Aucune loi unique ne les fonde à elle seule.
+
+#06-30 3 C S5
+Selon le support (arrêt Molex du 2 juillet 2014), quel critère la Cour de cassation exige-t-elle pour admettre le coemploi ?
++ Une triple confusion d’intérêts, d’activités et de direction, avec immixtion permanente
+- La simple appartenance de deux sociétés au même groupe économique
+- La détention de plus de la moitié du capital d’une filiale par sa société mère
+- Le versement ponctuel d’une avance de trésorerie entre deux filiales
+> Le support retient la formule de l’arrêt Molex (2014). En droit actuel, la Cour de cassation exige depuis le 25 novembre 2020 une immixtion permanente entraînant la perte totale d’autonomie d’action ; tes notes présentent le coemploi comme abandonné.
+
+#06-31 2 D S5,N43
+Dans laquelle de ces structures publiques de nombreux travailleurs ont-ils un statut de salarié régi par le Code du travail ?
++ Un établissement public industriel et commercial (EPIC)
+- Un établissement public administratif (EPA)
+- Une administration centrale de l’État
+- Une collectivité territoriale pour ses fonctionnaires
+> Les EPIC exercent une activité économique industrielle ou commerciale et emploient largement des salariés de droit privé. Les EPA, administrations d’État et collectivités relèvent en principe du droit de la fonction publique.
+
+#06-32 3 C N44
+Un particulier emploie une salariée à domicile. Quelle règle du Code civil oblige aussi son conjoint à répondre des créances nées de cet emploi ?
++ L’article 220 sur la solidarité ménagère
+- L’article 1101 sur la définition du contrat
+- L’article 1240 sur la responsabilité délictuelle
+- L’article 1710 sur le louage d’ouvrage
+> Toute dette contractée par un époux pour l’entretien du ménage ou l’éducation des enfants oblige l’autre solidairement (art. 220 C. civ.). La chambre sociale applique cette règle aux créances d’un salarié à domicile.
+
+#06-33 2 D N44
+Dans une société en difficulté, qui assume les prérogatives d’employeur une fois la liquidation judiciaire prononcée ?
++ Le liquidateur judiciaire
+- L’administrateur judiciaire
+- Le juge-commissaire
+- Le président du tribunal de commerce
+> En liquidation judiciaire, le liquidateur assume le rôle d’employeur. L’administrateur judiciaire intervient, lui, pendant la période d’observation (sauvegarde ou redressement).
+
+#06-34 2 M N44
+Pour qu’un chef d’entreprise délègue valablement une partie de ses pouvoirs à un salarié, que doit détenir ce délégataire ?
++ La compétence requise pour la mission
++ L’autorité et les moyens dans son périmètre
+- Un mandat de représentant du personnel
+- Une ancienneté d’au moins cinq ans dans l’entreprise
+> La délégation de pouvoirs suppose compétence, autorité et moyens dans le périmètre délégué. Ni un mandat représentatif ni une ancienneté minimale légale ne sont exigés.
+
+#06-35 2 D N45,N46
+Qu’est-ce qui distingue la mise à pied conservatoire de la mise à pied disciplinaire ?
++ La mise à pied conservatoire est une mesure d’attente, pas une sanction
+- La mise à pied conservatoire a une durée fixe prévue au règlement intérieur
+- La mise à pied disciplinaire s’applique uniquement en cas de faute lourde
+- La mise à pied disciplinaire laisse le salaire intégralement maintenu
+> La mise à pied conservatoire écarte immédiatement le salarié pendant une procédure de licenciement pour faute grave. La mise à pied disciplinaire est une sanction à durée déterminée, avec suspension du contrat et du salaire.
+
+#06-36 2 D N46
+Laquelle de ces décisions a été qualifiée de sanction disciplinaire par la jurisprudence ?
++ Une lettre de recadrage avec reproches précis et ordre de changer
+- Un simple compte rendu d’entretien annuel d’évaluation professionnelle
+- La révocation d’un mandat social décidée par l’assemblée des associés
+- Un refus d’accès à une formation motivé par des retards répétés
+> Une lettre contenant des reproches précis et un ordre de corriger un comportement constitue une sanction. Les trois autres mesures ne sont pas qualifiées de sanctions disciplinaires selon le cours.
+
+#06-37 2 C N46
+Quel principe l’arrêt Brinon du 31 mai 1956, confirmé par l’arrêt SAT de 2000, consacre-t-il ?
++ L’employeur est seul juge de l’opportunité économique de sa gestion
+- Le juge contrôle l’opportunité de chaque investissement de l’entreprise
+- Le CSE valide les choix commerciaux et financiers avant leur mise en œuvre
+- L’employeur doit obtenir l’accord des salariés pour réorganiser un service
+> Le juge ne contrôle pas l’opportunité économique des choix de gestion du chef d’entreprise. Il contrôle en revanche la légalité, la loyauté et le respect des droits des salariés.
+
+#06-38 2 P S9
+Un employeur mute un salarié dans le même secteur géographique uniquement pour lui nuire et le pousser à partir. Quelle limite franchit-il ?
++ L’obligation de bonne foi et l’interdiction de l’abus de droit
+- L’interdiction légale de muter un salarié sans clause de mobilité
+- L’obligation de consulter le juge avant toute mutation géographique
+- La règle selon laquelle la mutation exige toujours un avenant écrit
+> Même lorsqu’une mesure relève en apparence du pouvoir de direction, l’utiliser dans l’intention de nuire constitue un abus de droit contraire à la bonne foi (art. L. 1222-1).
+
+#06-39 2 C S9
+Quel rôle joue le CSE face aux décisions importantes de gestion (organisation, durée du travail, nouvelles technologies) ?
++ Il est informé et consulté avant la mise en œuvre
+- Il dispose d’un droit de veto bloquant toute réorganisation
+- Il rédige lui-même les décisions à la place du dirigeant
+- Il intervient uniquement après l’application de la mesure
+> L’article L. 2312-8 impose d’informer et de consulter le CSE sur ces décisions importantes. Son avis est obligatoire, mais ne remplace pas la décision de l’employeur.
+
+#06-40 3 P S9
+Un salarié est licencié pour avoir exercé normalement sa liberté d’expression, sans abus. Quelle est la sanction encourue ?
++ Le licenciement est nul, avec réintégration possible ou indemnité renforcée
+- Le licenciement est sans cause réelle et sérieuse, sans réintégration possible
+- Le licenciement est irrégulier pour vice de forme, avec un mois d’indemnité
+- Le licenciement reste valable si l’employeur verse une indemnité de préavis
+> Le licenciement prononcé en violation d’une liberté fondamentale est nul (et non simplement sans cause réelle et sérieuse). Il ouvre droit à la réintégration du salarié ou, à défaut, à une indemnisation renforcée.
+
+#06-41 2 P N48
+Une entreprise propose une modification du contrat pour un motif non inhérent à la personne du salarié, qui la refuse. Si l’employeur rompt le contrat, quelle est la qualification de cette rupture ?
++ Un licenciement pour motif économique
+- Un licenciement disciplinaire pour faute grave
+- Une démission présumée du salarié
+- Une rupture conventionnelle automatique
+> Refuser une modification du contrat n’est pas fautif. Lorsque la modification reposait sur une cause non inhérente au salarié, la rupture qui en résulte relève du licenciement pour motif économique (Cass. soc., 28 mai 2019).
+
+#06-42 2 D S8
+Une entreprise de 80 salariés dispose d’un règlement intérieur qui ne mentionne pas la rétrogradation. L’employeur peut-il néanmoins prononcer cette sanction ?
++ Non, seules les sanctions prévues par le règlement intérieur peuvent être prononcées
+- Oui, car le Code du travail autorise toute sanction non pécuniaire
+- Oui, à condition de tenir d’abord un entretien préalable avec le salarié
+- Non, sauf si le salarié accepte la sanction par un écrit signé
+> C’est le principe de légalité des sanctions : hors licenciement, seules les sanctions prévues par le règlement intérieur peuvent être prononcées lorsqu’il en existe un (Support, p. 8).
+
+#07-08 1 C S11
+Pour un agent de maîtrise embauché en CDI, combien dure au maximum l’essai initial (sans renouvellement) ?
++ 3 mois
+- 1 mois
+- 2 mois
+- 4 mois
+> La durée initiale légale est de 2 mois pour les ouvriers et employés, 3 mois pour les techniciens et agents de maîtrise, et 4 mois pour les cadres.
+
+#07-09 2 M S11,N33
+Quelles conditions sont requises pour renouveler une fois la période d’essai d’un CDI ?
++ Le renouvellement est prévu par un accord de branche étendu
++ La possibilité de renouvellement figure dans le contrat de travail
+- Le renouvellement est autorisé par l’inspection du travail
+- Le salarié a moins d’un an d’expérience dans le secteur
+> Le renouvellement unique ne se présume pas : il exige un accord de branche étendu, une clause expresse dans le contrat (ou la lettre d’engagement) et, en droit, l’accord exprès du salarié.
+
+#07-10 2 D S11,N55
+Lequel de ces modes de rupture est propre au CDI et interdit au salarié en CDD après la période d’essai ?
++ La démission
+- La rupture d’un commun accord
+- La rupture pour faute grave
+- La rupture pour inaptitude constatée par le médecin du travail
+> Le salarié en CDD ne peut pas démissionner librement après la période d’essai : il ne peut rompre avant le terme que dans les cas prévus par la loi (notamment embauche en CDI ailleurs ou accord commun).
+
+#07-11 2 M S11
+Dans quelles situations l’employeur peut-il légalement conclure un CDD ?
++ Pour remplacer un salarié absent pour maladie
++ Pour faire face à un accroissement temporaire d’activité
+- Pour remplacer un salarié qui participe à une grève
+- Pour pourvoir durablement un emploi lié à l’activité normale
+> Le CDD répond à une tâche précise et temporaire. Il est strictement interdit pour remplacer un gréviste ou pour couvrir durablement l’activité permanente de l’entreprise.
+
+#07-12 1 C S11
+En règle générale, quelle est la durée maximale d’un CDD à terme précis, renouvellements compris, et combien de renouvellements sont possibles ?
++ 18 mois et 2 renouvellements
+- 12 mois et 1 renouvellement
+- 24 mois et 3 renouvellements
+- 18 mois et 3 renouvellements
+> Sans accord de branche dérogatoire, la durée maximale de principe est de 18 mois, avec au maximum 2 renouvellements (soit 3 périodes au total).
+
+#07-13 3 D S11,N54
+Dans quel cas la durée maximale d’un CDD à terme précis est-elle réduite à 9 mois ?
++ Dans l’attente de l’entrée en service d’un salarié recruté en CDI
+- Pour faire face à une commande exceptionnelle à l’exportation
+- Pour remplacer un salarié absent en congé parental d’éducation
+- Pour le départ définitif d’un salarié avant la suppression du poste
+> La limite de 9 mois vise l’attente d’un salarié déjà recruté en CDI et les travaux urgents de sécurité. La commande exceptionnelle à l’export et la suppression de poste ont un plafond de 24 mois.
+
+#07-14 3 C S11,N54
+Dans quel cas un CDD à terme précis peut-il atteindre une durée maximale de 24 mois ?
++ Une commande exceptionnelle à l’exportation
+- Un accroissement temporaire ordinaire d’activité
+- L’attente de l’entrée en fonction d’un salarié en CDI
+- Des travaux urgents nécessaires pour prévenir un danger
+> Les 24 mois s’appliquent notamment à la commande exceptionnelle à l’exportation, au départ définitif avant suppression de poste et à l’exécution à l’étranger. L’accroissement ordinaire est limité à 18 mois, l’attente d’un CDI et les travaux urgents à 9 mois.
+
+#07-15 2 P S11
+Un salarié signe un CDD de 4 mois. Quelle est la durée maximale légale de sa période d’essai ?
++ 2 semaines
+- 1 semaine
+- 1 mois
+- 2 mois
+> En CDD, la période d’essai est d’1 jour par semaine, plafonnée à 2 semaines pour un contrat de 6 mois ou moins. Tes notes évoquent aussi « 1 mois renouvelable » p. 33 : suis le support.
+
+#07-16 2 C S11
+Un CDD est conclu pour dix mois. Quel plafond légal s’applique à son essai ?
++ 1 mois
+- 2 semaines
+- 2 mois
+- 3 mois
+> Au-delà de 6 mois de contrat, la période d’essai d’un CDD est plafonnée à 1 mois (contre 2 semaines pour un CDD de 6 mois ou moins).
+
+#07-17 1 C S11
+Quel est le taux légal de principe de l’indemnité de précarité versée à la fin d’un CDD ?
++ 10 % de la rémunération brute totale
+- 5 % de la rémunération brute totale
+- 15 % de la rémunération nette totale
+- 20 % du dernier salaire mensuel brut
+> L’indemnité de fin de contrat s’élève en principe à 10 % de la rémunération brute totale perçue pendant le CDD (réductible à 6 % par accord collectif avec contrepartie de formation).
+
+#07-18 2 D S11,S12,N56
+En l’absence de disposition conventionnelle plus favorable, dans lequel de ces cas l’indemnité de précarité n’est-elle pas due en fin de CDD ?
++ Pour un CDD saisonnier
+- Pour un CDD conclu en cas d’accroissement temporaire d’activité
+- Pour un CDD conclu en remplacement d’un salarié malade
+- Pour un CDD renouvelé une fois jusqu’à son terme prévu
+> Le CDD saisonnier (tout comme le CDD d’usage, le contrat vacances d’un étudiant ou la poursuite immédiate en CDI) n’ouvre pas droit à l’indemnité de précarité, sauf règle conventionnelle plus favorable.
+
+#07-19 2 M S11,N55
+Après la période d’essai, quels motifs permettent de rompre un CDD avant son terme ?
++ Une embauche du salarié en CDI chez un autre employeur
++ Une faute grave ou un cas de force majeure
+- Une baisse passagère du chiffre d’affaires de l’entreprise
+- Une simple démission du salarié pour convenance personnelle
+> Les cinq cas légaux sont l’accord des parties, la faute grave, la force majeure, l’inaptitude constatée par le médecin du travail et l’embauche en CDI ailleurs. Une baisse d’activité ou une démission simple ne suffisent pas.
+
+#07-20 2 P S11,S12,N57
+Une entreprise fait travailler un salarié en CDD sans contrat écrit. Que peut obtenir le salarié, et devant quelle formation du conseil de prud’hommes ?
++ La requalification en CDI, directement devant le bureau de jugement
+- La nullité du contrat sans indemnité, devant le bureau de conciliation
+- La remise tardive du contrat écrit, devant le tribunal de commerce
+- La requalification en CDI, après deux phases de conciliation obligatoires
+> Sans écrit ou sans motif précis, le CDD peut être requalifié en CDI à la demande du salarié. L’action en requalification va directement au bureau de jugement, sans passage par la conciliation.
+
+#07-21 2 D N54
+Lorsqu’un CDD est conclu à terme imprécis (par exemple pour remplacer un salarié malade), quelle mention doit remplacer la date de fin ?
++ Une durée minimale
+- Une durée maximale de 18 mois
+- Une clause de renouvellement obligatoire
+- Un délai de préavis de deux mois
+> Un CDD à terme imprécis n’a pas de date de fin fixe : il se termine au retour effectif du salarié remplacé ou à la réalisation de son objet, mais doit obligatoirement indiquer une durée minimale.
+
+#07-22 2 P N55
+Un CDD de 6 mois pour accroissement d’activité s’achève. Sans accord dérogatoire, quelle règle légale fixe le délai de carence sur le même poste ?
++ Le tiers de la durée du contrat, en jours d’ouverture de l’entreprise
+- La moitié de la durée du contrat, en jours d’ouverture de l’entreprise
+- Le tiers de la durée du contrat, en jours calendaires uniquement
+- Aucun délai de carence dès que le contrat initial dépasse 3 mois
+> Pour un contrat d’au moins 14 jours, le délai de carence légal est égal au tiers de la durée du contrat précédent (renouvellement inclus), décompté en jours d’ouverture de l’entreprise (art. L. 1244-3-1).
+
+#07-23 3 D S12,N55
+Pour une mission d’intérim ou un CDD d’une durée inférieure à 14 jours, comment calcule-t-on le délai de carence légal ?
++ La moitié de la durée du contrat précédent
+- Le tiers de la durée du contrat précédent
+- Le quart de la durée du contrat précédent
+- Aucun délai de carence sous 14 jours
+> La règle distingue deux cas : le tiers de la durée si le contrat dure 14 jours ou plus, et la moitié s’il dure moins de 14 jours.
+
+#07-24 2 P N55
+Un CDD à terme précis arrive à échéance le vendredi. Le lundi suivant, le salarié revient travailler avec l’accord de l’employeur, sans avenant signé avant le terme. Que se passe-t-il ?
++ Le CDD se transforme en CDI
+- Le CDD est renouvelé automatiquement pour la même durée
+- Le salarié travaille sans contrat et n’a pas droit au salaire
+- L’employeur dispose de 2 jours ouvrables pour signer un avenant
+> Si la relation se poursuit après l’échéance sans avenant conclu avant le terme, le CDD devient un CDI. Les 2 jours ouvrables concernent la remise du contrat initial, pas un renouvellement après coup.
+
+#07-25 2 D S12,N56
+Dans le travail temporaire, quels sont les deux contrats distincts qui lient les trois acteurs ?
++ Le contrat de mise à disposition et le contrat de mission
+- Le contrat d’entreprise et le contrat de mandat
+- Le contrat de portage et le contrat de prestation
+- Le contrat de placement et le contrat à durée indéterminée
+> L’ETT conclut un contrat de mise à disposition avec l’entreprise utilisatrice et un contrat de mission avec l’intérimaire.
+
+#07-26 2 C S12
+Après la mise à disposition d’un intérimaire, dans quel délai l’ETT doit-elle lui transmettre le contrat de mission ?
++ Dans les 2 jours ouvrables suivant la mise à disposition
+- Dans les 5 jours ouvrables suivant la mise à disposition
+- Au plus tard à la fin de la première semaine de mission
+- Avant la fin de la période d’essai de la mission
+> Comme pour le CDD, le contrat de mission est obligatoirement écrit et transmis dans les 2 jours ouvrables qui suivent la mise à disposition.
+
+#07-27 3 C S12
+Sauf convention collective différente, quelle est la durée maximale de la période d’essai pour une mission d’intérim de 6 semaines ?
++ 3 jours
+- 2 jours
+- 5 jours
+- 2 semaines
+> En intérim, la période d’essai maximale est de 2 jours (mission de moins d’1 mois), 3 jours (de 1 à 2 mois) et 5 jours (plus de 2 mois). Six semaines entrent dans la tranche de 1 à 2 mois.
+
+#07-28 2 C S12
+À la fin d’une mission d’intérim, quelles indemnités minimales l’intérimaire perçoit-il en principe ?
++ Une indemnité de fin de mission d’au moins 10 % et une indemnité de congés payés d’au moins 10 %
+- Une indemnité de fin de mission de 5 % uniquement, sans indemnité de congés payés
+- Une indemnité compensatrice de préavis d’un mois et une prime de licenciement
+- Une indemnité unique de 10 % couvrant à la fois la précarité et les congés payés
+> L’intérimaire touche en principe deux indemnités distinctes : l’indemnité de fin de mission (au moins 10 % du brut total) et l’indemnité compensatrice de congés payés (au moins 10 %).
+
+#07-29 2 D S12
+Quelle est la particularité du CDI intérimaire ?
++ C’est un CDI conclu avec l’entreprise de travail temporaire, alternant des missions
+- C’est un CDI conclu directement avec l’entreprise utilisatrice après 18 mois
+- C’est un CDD de 36 mois renouvelable sans délai de carence
+- C’est un statut d’indépendant rattaché à une société de portage salarial
+> Le CDI intérimaire associe la stabilité d’un CDI signé avec l’ETT et la souplesse de missions successives chez des entreprises utilisatrices.
+
+#07-30 2 D S12
+Quelle proposition oppose correctement le contrat d’apprentissage et le contrat de professionnalisation ?
++ L’apprentissage vise une formation initiale, la professionnalisation une qualification en formation continue
+- L’apprentissage est conclu en CDI seulement, la professionnalisation en CDD seulement
+- L’apprentissage vise les demandeurs d’emploi dès 26 ans, la professionnalisation les mineurs
+- L’apprentissage écarte le statut de salarié, alors que la professionnalisation l’accorde
+> Les deux contrats donnent le statut de salarié et peuvent être conclus en CDD ou en CDI. L’apprentissage relève de la formation initiale (diplôme ou titre) et la professionnalisation de la formation continue.
+
+#07-31 1 C S12
+En règle générale, à quelle tranche d’âge s’adresse le contrat d’apprentissage ?
++ De 16 à 29 ans révolus (15 ans après la 3e)
+- De 16 à 25 ans révolus (hors dérogations)
+- De 18 à 35 ans révolus (hors dérogations)
+- Aux demandeurs d’emploi dès 26 ans
+> L’apprentissage vise en principe les 16 à 29 ans révolus (avec dérogations, et dès 15 ans après la 3e). La tranche 16-25 ans révolus (et demandeurs d’emploi dès 26 ans) correspond au contrat de professionnalisation.
+
+#07-32 2 D S12
+Comment compare-t-on la fourchette légale de salaire entre apprentissage et professionnalisation ?
++ 27 % à 100 % du SMIC en apprentissage, 55 % à 100 % en professionnalisation
+- 55 % à 100 % du SMIC en apprentissage, 27 % à 100 % en professionnalisation
+- 80 % à 100 % du SMIC dans les deux contrats sans distinction
+- Une gratification non soumise au SMIC dans les deux contrats
+> Les deux alternants sont salariés et rémunérés en pourcentage du SMIC selon l’âge et le niveau de diplôme : à partir de 27 % en apprentissage et 55 % en professionnalisation.
+
+#07-33 2 P S12,N55
+Un salarié travaille 20 heures par semaine sans contrat écrit. Que peut-il demander au juge ?
++ La requalification de son contrat à temps partiel en temps plein
+- La nullité de son contrat avec restitution des salaires perçus
+- L’attribution automatique d’une indemnité de précarité de 10 %
+- La requalification de sa relation en contrat de travail temporaire
+> Le contrat à temps partiel doit être écrit et indiquer la durée du travail (et sa répartition). Sans écrit, il est présumé à temps plein et le salarié peut obtenir la requalification.
+
+#07-34 2 C S13,N52
+Quelle est la particularité du CDI de chantier ou d’opération ?
++ Il est conclu en CDI mais prend fin avec l’achèvement du chantier ou de l’opération
+- Il est réservé aux chantiers publics de moins de six mois
+- Il peut être utilisé dans toute entreprise sans accord de branche
+- Il ouvre droit à l’indemnité de précarité de 10 % propre au CDD
+> Le CDI de chantier (ou d’opération) n’a pas de date de fin fixe, mais comporte une cause autonome de rupture liée à la fin de l’opération, dans les secteurs où un accord ou une convention de branche le permet.
+
+#07-35 2 D S12
+Quel contrat permet d’alterner périodes travaillées et périodes non travaillées dans un secteur à forte variation d’activité ?
++ Le CDI intermittent
+- Le contrat unique d’insertion (CUI)
+- Le portage salarial
+- Le CDI de chantier
+> Le CDI intermittent répond aux variations d’activité avec alternance de périodes travaillées et non travaillées. Le CUI est un contrat aidé d’insertion et le CDI de chantier s’achève avec une opération précise.
+
+#07-36 2 D S13,N58
+Quelle différence essentielle sépare la clause de non-concurrence de la clause d’exclusivité et de l’obligation de loyauté ?
++ La clause de non-concurrence joue après la rupture du contrat, les autres pendant son exécution
+- La clause de non-concurrence s’applique d’office sans écrit, contrairement à l’obligation de loyauté
+- La clause d’exclusivité exige une contrepartie financière après la rupture du contrat
+- L’obligation de loyauté interdit au salarié de travailler chez un concurrent pendant deux ans après son départ
+> Pendant le contrat, le salarié est tenu à la loyauté (et, s’il l’a signée, à l’exclusivité). La clause de non-concurrence prend le relais après la rupture, d’où son encadrement strict.
+
+#07-37 2 C S13,N59
+De quand datent les arrêts de principe de la Cour de cassation qui fixent les conditions de validité de la clause de non-concurrence ?
++ Du 10 juillet 2002
+- Du 13 novembre 1996
+- Du 2 octobre 2001
+- Du 7 juin 2006
+> Les arrêts du 10 juillet 2002 posent les conditions cumulatives (intérêts légitimes, limites dans le temps et l’espace, spécificités de l’emploi et contrepartie financière). Le 7 juin 2006 concerne la clause de mobilité et le 2 octobre 2001 l’arrêt Nikon.
+
+#07-38 3 P S14
+Un contrat prévoit une clause de non-concurrence dont la contrepartie financière est réduite de moitié en cas de démission ou de faute grave. Que vaut cette réduction ?
++ Elle est illicite : la contrepartie ne peut pas être minorée selon le motif de la rupture
+- Elle est valable en cas de faute grave, mais pas en cas de démission
+- Elle est valable dans les deux cas si le salarié a signé le contrat
+- Elle est valable si la convention collective ne dit rien sur ce point
+> La contrepartie financière est due quelle que soit la cause de la rupture et ne peut jamais être minorée en fonction de son motif (faute grave ou démission).
+
+#07-39 2 P S14
+Une clause de non-concurrence prévoit une contrepartie financière manifestement dérisoire. Quelle est la conséquence juridique ?
++ Elle équivaut à une absence de contrepartie et entraîne la nullité de la clause
+- Elle reste valable, mais l’employeur doit la doubler après la rupture
+- Elle empêche seulement l’employeur de saisir le juge en référé
+- Elle s’applique pendant la moitié de la durée initialement prévue
+> Une contrepartie dérisoire est assimilée à une absence de contrepartie financière, ce qui rend la clause nulle. Le salarié n’est alors pas tenu de la respecter.
+
+#07-40 3 C S14
+Depuis le revirement jurisprudentiel de 2016, que doit établir le salarié pour obtenir des dommages-intérêts face à une clause de non-concurrence illicite ?
++ L’existence d’un préjudice causé par cette clause
+- La mauvaise foi intentionnelle de son employeur lors de l’embauche
+- Une décision préalable de l’inspecteur du travail annulant la clause
+- Rien de plus : l’illicéité de la clause entraîne une indemnisation automatique
+> Depuis 2016, l’illicéité d’une clause de non-concurrence ne cause plus un préjudice automatique : le salarié doit démontrer le préjudice qu’elle lui a causé pour obtenir des dommages-intérêts.
+
+#07-41 2 P S14
+Une clause de non-concurrence autorise la renonciation sans fixer de délai (ni dans le contrat ni dans la convention collective). Jusqu’à quand l’employeur peut-il libérer unilatéralement le salarié ?
++ Au plus tard à la date de départ effective du salarié
+- Jusqu’à un mois après la date de départ effective du salarié
+- À tout moment pendant toute la durée d’application de la clause
+- Uniquement avant le début de la période d’essai du salarié
+> À défaut de délai prévu, la renonciation intervient au plus tard au départ effectif du salarié (et la faculté de renoncer unilatéralement doit être prévue par le contrat ou la convention, sinon l’accord du salarié est requis).
+
+#07-42 2 M S14
+Si un salarié viole une clause de non-concurrence valable, que peut obtenir son ancien employeur ?
++ La cessation et le remboursement de la contrepartie financière
++ Des dommages-intérêts et la cessation du trouble, éventuellement sous astreinte
+- Une amende pénale versée directement à l’ancien employeur
+- L’annulation automatique du contrat signé avec le nouvel employeur
+> L’ancien employeur peut cesser de payer la contrepartie, en demander le remboursement (pour la période de violation), réclamer des dommages-intérêts, saisir le juge (notamment en référé) et engager la responsabilité du nouvel employeur de mauvaise foi.
+
+#07-43 2 D S15
+En l’absence de clause de mobilité dans le contrat, quand l’employeur peut-il imposer un changement de lieu de travail ?
++ Lorsque le nouveau lieu reste dans le même secteur géographique
+- Uniquement lorsque le changement de lieu se fait dans la même commune
+- Jamais : tout changement de lieu modifie le contrat de travail
+- Dans toute la France, tant que le salaire ne diminue pas
+> Sans clause de mobilité, le lieu de travail n’est pas contractualisé : rester dans le même secteur géographique (bassin d’emploi) relève du pouvoir de direction. En sortir exige l’accord du salarié.
+
+#07-44 3 P S15,N58
+Un salarié lié par une clause de mobilité valable est prévenu 24 heures à l’avance d’une mutation dans la zone prévue, accompagnée d’une baisse de sa qualification. Son refus est-il fautif ?
++ Non, le délai est insuffisant et la qualification ne peut être modifiée sans accord
+- Oui, la clause autorise la mutation et l’ajustement de la qualification
+- Oui, si l’employeur porte le délai de prévenance à 48 heures
+- Non, mais uniquement à cause du délai, la qualification pouvant évoluer
+> La mise en œuvre d’une clause de mobilité exige un délai de prévenance suffisant (24 heures est insuffisant, Cass. soc., 28 nov. 2012) et ne peut jamais modifier un autre élément essentiel comme la qualification ou la rémunération.
