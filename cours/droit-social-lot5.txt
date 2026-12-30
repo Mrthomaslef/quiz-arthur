@@ -1,0 +1,473 @@
+@lot 5
+
+#11-02 2 C N48,N49
+Quel principe fondamental la chambre sociale de la Cour de cassation a-t-elle consacré dans l’arrêt Nikon du 2 octobre 2001 ?
++ Le salarié a droit, même au temps et au lieu de travail, au respect de l’intimité de sa vie privée
+- L’employeur peut lire librement tous les messages échangés sur l’ordinateur professionnel sans exception
+- Le salarié peut utiliser son matériel professionnel à titre personnel sans jamais encourir de sanction
+- La vie privée du salarié cesse d’être protégée dès lors qu’il signe une charte informatique interne
+> L’arrêt Nikon du 2 octobre 2001 affirme que le salarié conserve le droit au respect de l’intimité de sa vie privée et au secret des correspondances personnelles, même au temps et au lieu de travail.
+
+#11-03 2 D S21,N48,N49
+Sur un ordinateur professionnel mis à la disposition du salarié, comment le droit traite-t-il les fichiers ordinaires par rapport aux fichiers marqués « personnels » ?
++ Les premiers sont présumés professionnels ; les seconds exigent la présence du salarié (ou qu’il soit appelé), sauf risque particulier
+- Tous les fichiers présents sur un poste professionnel appartiennent à l’employeur et peuvent toujours être ouverts librement
+- Aucun fichier présent sur l’ordinateur professionnel ne peut être ouvert sans la présence d’un représentant du personnel
+- Les fichiers marqués « personnels » ne peuvent être ouverts qu’après autorisation préalable de l’inspecteur du travail
+> Les dossiers et messages sur l’outil professionnel sont présumés professionnels. S’ils sont expressément identifiés comme « personnels » ou « privés », l’employeur ne peut les ouvrir qu’en présence du salarié (ou celui-ci dûment appelé), sauf risque ou événement particulier.
+
+#11-04 2 P N50
+Une salariée critique sa supérieure hiérarchique dans un groupe privé de messagerie limité à quatorze personnes. Selon l’arrêt du 12 septembre 2018, l’employeur peut-il la licencier pour abus de sa liberté d’expression ?
++ Non, car ces échanges dans un cercle restreint relèvent d’une conversation privée et non d’une publication publique
+- Oui, car toute critique de la hiérarchie sur un réseau social constitue automatiquement une faute grave
+- Oui, dès que le groupe de messagerie réunit plus de cinq personnes appartenant à la même entreprise
+- Non, mais uniquement si les propos ont été publiés en dehors des horaires habituels de travail
+> Dans son arrêt du 12 septembre 2018, la chambre sociale a jugé que des critiques tenues dans un groupe privé restreint à quatorze personnes relèvent de la conversation privée, contrairement à un profil public accessible à des tiers.
+
+#11-05 1 D S21,N50
+Dans l’exercice de la liberté d’expression du salarié, quels propos caractérisent un abus susceptible d’être sanctionné ?
++ Des propos injurieux, diffamatoires ou excessifs
+- Des critiques formulées contre un choix de gestion de la direction
+- Des prises de parole syndicales tenues hors du temps de travail
+- Des remarques exprimées lors d’une réunion interne d’équipe
+> La liberté d’expression s’applique dans et hors de l’entreprise, y compris pour critiquer une réorganisation. Seul l’abus — caractérisé par des propos injurieux, diffamatoires ou excessifs — peut être sanctionné.
+
+#11-06 2 P N50
+Dans l’affaire Fun and Pro (9 novembre 2022), un salarié est licencié pour avoir refusé de participer à des séminaires festifs ponctués de comportements excessifs. Sur quel fondement la Cour de cassation écarte-t-elle ce licenciement ?
++ Le salarié bénéficie de sa liberté d’opinion et n’est pas tenu de participer à des moments festifs non obligatoires heurtant ses convictions
+- L’employeur ne peut jamais organiser de séminaires d’intégration en dehors des locaux habituels de l’entreprise
+- Un licenciement disciplinaire est impossible si le salarié n’a reçu aucun avertissement préalable au cours des six derniers mois
+- Les séminaires professionnels relèvent exclusivement du CSE et ne peuvent être imposés par la direction
+> Selon tes notes (p. 50), le salarié n’a aucune obligation de participer à des moments festifs heurtant ses convictions (liberté d’opinion). En droit positif, la Cour de cassation a plus précisément prononcé la nullité du licenciement pour atteinte à la liberté d’expression.
+
+#11-07 2 P S21
+Un salarié commet un fait relevant de sa vie personnelle en dehors du temps de travail, sans manquer à une obligation contractuelle. À quelle condition l’employeur peut-il néanmoins le licencier ?
++ Si ce fait cause un trouble objectif caractérisé au fonctionnement de l’entreprise
+- Si ce fait est commis pendant une période de congés payés ou de repos hebdomadaire
+- Si le fait a été constaté par au moins deux collègues en dehors de l’entreprise
+- Si le règlement intérieur interdit par avance tout comportement fautif hors du travail
+> En principe, un fait de la vie personnelle ne peut pas justifier un licenciement disciplinaire. Un licenciement reste toutefois envisageable s’il provoque un trouble objectif caractérisé au sein de l’entreprise.
+
+#11-08 2 M S21,N51
+Quelles conditions doit remplir une clause de neutralité restreignant le port visible de signes religieux dans une entreprise privée d’au moins 50 salariés ?
++ Figurer dans le règlement intérieur de l’entreprise
++ Être générale, indifférenciée, justifiée et proportionnée au but recherché
+- Viser uniquement une catégorie particulière de signes religieux jugés trop visibles
+- Être validée par un accord unanime de tous les salariés avant son application
+> Une clause de neutralité dans le secteur privé doit figurer au règlement intérieur (ou dans une note de service soumise au même régime sous 50 salariés), être générale et indifférenciée (tout signe politique, philosophique ou religieux), justifiée et proportionnée (contact clientèle, hygiène, sécurité).
+
+#11-09 2 C S21,N48
+Lors de l’exercice licite du droit de grève, quelle est la seule faute qui permet de licencier un salarié gréviste ?
++ La faute lourde
+- La faute simple
+- La faute grave
+- L’insuffisance professionnelle
+> Le droit de grève est garanti par la Constitution : son exercice licite ne peut entraîner aucune sanction ni aucun licenciement, sauf faute lourde (art. L. 2511-1). La faute grave ou la faute simple ne suffisent pas.
+
+#11-10 3 P N49
+Un employeur produit devant le juge un enregistrement vidéo clandestin pour démontrer un vol commis par un salarié. Quelle règle l’assemblée plénière du 22 décembre 2023 applique-t-elle à cette preuve déloyale ?
++ Elle est admise si elle est indispensable au droit à la preuve et strictement proportionnée au but poursuivi
+- Elle est admise dès que l’employeur la transmet au CSE dans les quarante-huit heures suivant les faits
+- Elle est admise sans autre condition dès que le préjudice subi dépasse un mois de salaire du salarié
+- Elle est écartée d’office dans tous les cas, sans pouvoir jamais être examinée par le juge judiciaire
+> Par ses arrêts d’assemblée plénière du 22 décembre 2023, la Cour de cassation admet la production d’une preuve déloyale lorsqu’elle est indispensable au droit à la preuve et strictement proportionnée ; elle est refusée si d’autres preuves licites existent (Cass. soc., 17 janv. 2024).
+
+#11-11 2 D N49
+Parmi ces procédés de contrôle de l’activité des salariés, lequel porte en principe une atteinte excessive à la vie privée (hors exception du droit à la preuve) ?
++ Faire suivre un salarié par une filature non portée à sa connaissance
+- Faire contrôler l’activité par un supérieur hiérarchique pendant le travail
+- Consulter les SMS d’un téléphone professionnel non identifiés comme personnels
+- Ouvrir une clé USB branchée sur un ordinateur professionnel sans mention personnelle
+> La filature organisée à l’insu du salarié porte une atteinte excessive à la vie privée. À l’inverse, la simple surveillance par un supérieur (26 avr. 2006), les SMS professionnels non marqués personnels et la clé USB branchée sur un poste professionnel (25 sept. 2024) ne sont pas illicites en eux-mêmes.
+
+#11-12 2 C S21,N14
+Comment la loi protège-t-elle le salarié lanceur d’alerte qui signale de bonne foi et sans contrepartie financière directe des faits graves liés à l’entreprise ?
++ Toute sanction ou tout licenciement motivé par l’alerte est interdit, et la rupture est nulle de plein droit
+- Le salarié bénéficie seulement d’un allongement de son préavis en cas de licenciement ultérieur
+- L’employeur peut le licencier pour motif personnel, mais doit lui verser une indemnité majorée de moitié
+- La protection ne s’applique que si le salarié détient un mandat de délégué syndical ou d’élu du CSE
+> L’article L. 1132-3-3 (renforcé par la loi Sapin 2 de 2016 et la loi du 21 mars 2022) interdit tout refus d’embauche, sanction ou licenciement contre un lanceur d’alerte de bonne foi et désintéressé ; la rupture est nulle de plein droit (Cass. soc., 30 juin 2016).
+
+#11-13 2 C S21,S22
+Quelle sanction encourt un licenciement prononcé en violation injustifiée d’une liberté fondamentale du salarié ?
++ La nullité du licenciement, avec réintégration possible ou indemnisation renforcée
+- Une simple requalification en licenciement pour faute simple avec paiement du préavis
+- Une amende administrative versée à l’État sans indemnisation supplémentaire du salarié
+- La suspension provisoire du contrat pendant trois mois le temps d’une médiation
+> Une atteinte injustifiée à une liberté fondamentale entraîne la nullité du licenciement (ou de la sanction), ouvrant droit à la réintégration du salarié ou à une indemnisation renforcée ainsi qu’à des dommages et intérêts.
+
+#11-14 1 C S21,N48,N49
+Quels textes ou autorités encadrent principalement la protection des données personnelles des salariés en cas de vidéosurveillance ou de géolocalisation ?
++ Le RGPD et la CNIL, qui garantissent les droits d’information, d’accès et de rectification
+- Le seul règlement intérieur de l’entreprise, validé par le greffe du conseil de prud’hommes
+- Les conventions collectives de branche, à l’exclusion de toute réglementation européenne
+- Le ministère de l’Économie et l’URSSAF, sans contrôle d’une autorité dédiée aux données
+> Dès lors qu’un dispositif de contrôle (vidéosurveillance, géolocalisation, suivi informatique) traite des données personnelles, le RGPD et la CNIL s’appliquent, garantissant notamment les droits d’information, d’accès et de rectification.
+
+#01-01 1 C N1,N2
+Quelles sont les deux grandes composantes qui forment ensemble le droit social ?
++ Le droit du travail et le droit de la sécurité sociale
+- Le droit commercial et le droit des sociétés privées
+- Le droit constitutionnel et le droit administratif général
+- Le droit de la consommation et le droit de la concurrence
+> Le droit social regroupe deux grands volets : le droit de la sécurité sociale (garantir un revenu aux personnes ne pouvant plus ou pas travailler) et le droit du travail (structurer les relations entre employeurs et salariés).
+
+#01-02 2 C N1
+Aux côtés de la maladie, de la famille, de la retraite et des risques professionnels, quelle est la cinquième branche de la Sécurité sociale ?
++ La branche autonomie, liée au vieillissement de la population
+- La branche logement, dédiée aux aides au loyer des ménages
+- La branche chômage, gérée exclusivement par les collectivités locales
+- La branche formation, consacrée aux congés d’études supérieures
+> Les cinq branches de la Sécurité sociale sont la maladie, la famille, la retraite, les accidents du travail et maladies professionnelles (AT-MP), et la branche autonomie, créée face au vieillissement démographique.
+
+#01-03 2 D N1
+Quelle différence majeure oppose le modèle bismarckien au modèle beveridgien de financement de la Sécurité sociale ?
++ Le modèle bismarckien repose sur les cotisations sociales liées au travail, le modèle beveridgien sur l’impôt
+- Le modèle bismarckien est financé par des dons privés, le modèle beveridgien par des emprunts bancaires
+- Le modèle bismarckien est d’origine britannique, le modèle beveridgien est né en Allemagne au XIXe siècle
+- Le modèle bismarckien couvre uniquement les retraites, le modèle beveridgien couvre uniquement la maladie
+> Le modèle allemand de Bismarck finance la protection sociale par des cotisations assises sur le travail (modèle dont la France s’est historiquement inspirée via l’Alsace-Moselle), tandis que le modèle britannique de Beveridge la finance par l’impôt.
+
+#01-04 1 D N2
+En droit du travail, que couvrent respectivement les relations individuelles et les relations collectives ?
++ Les relations individuelles portent sur le contrat de chaque salarié ; les collectives couvrent les IRP, la négociation collective et les conflits collectifs
+- Les relations individuelles concernent uniquement les cadres ; les collectives concernent uniquement les ouvriers et employés
+- Les relations individuelles relèvent du tribunal de commerce ; les collectives relèvent du conseil de prud’hommes
+- Les relations individuelles regroupent les accords de branche ; les collectives regroupent la formation et la rupture du contrat
+> Les relations individuelles organisent le lien entre l’employeur et chaque salarié à travers le contrat (formation, exécution, rupture). Les relations collectives portent sur les IRP, la négociation collective et les conflits collectifs (grève).
+
+#01-05 2 C N2
+Quels sont les quatre niveaux principaux de négociation des conventions et accords collectifs cités dans le cours ?
++ National interprofessionnel, branche, entreprise et groupe d’entreprises
+- Communal, départemental, régional et national interprofessionnel
+- Individuel, service, établissement et chambre de commerce
+- Syndical, prud’homal, ministériel et parlementaire
+> Les notes distinguent quatre niveaux principaux de négociation collective : l’accord national interprofessionnel (ANI), la convention collective de branche, l’accord d’entreprise et l’accord de groupe.
+
+#01-06 2 D N2
+Quelle position la Révolution française a-t-elle adoptée vis-à-vis des libertés individuelles et des libertés collectives du travail ?
++ Elle a consacré la liberté individuelle du travail en supprimant les corporations, mais a refusé les libertés collectives
+- Elle a instauré la liberté syndicale et le droit de grève dès 1789 tout en maintenant les corporations de métiers
+- Elle a interdit toute liberté de choisir son métier pour réserver l’emploi aux membres de l’administration royale
+- Elle a créé simultanément le Code du travail, les conventions collectives et la Sécurité sociale dès 1791
+> Les révolutionnaires ont proclamé la liberté individuelle (libre choix de sa profession, suppression des corporations), l’égalité et la laïcité, mais sont restés hostiles aux libertés collectives (association, syndicat, grève), jugées sources de troubles.
+
+#01-07 1 C N3
+Quelle juridiction spécifique du travail a été créée dès 1806, deux ans après le Code civil de 1804 ?
++ Le premier conseil de prud’hommes
+- La chambre sociale de la Cour de cassation
+- Le tribunal des affaires de sécurité sociale
+- Le tribunal administratif des litiges sociaux
+> Alors que le Code civil de 1804 ne consacrait pas de véritable droit du travail, le premier conseil de prud’hommes a été créé dès 1806.
+
+#01-08 1 C N3
+Quelle mesure de protection a été adoptée par la première grande loi sociale de 1841 ?
++ L’interdiction d’employer des enfants de moins de 8 ans
+- L’instauration de la journée de 8 heures pour tous les adultes
+- La création des deux premières semaines de congés payés
+- La reconnaissance du droit de constituer des syndicats ouvriers
+> La loi de 1841 constitue le premier texte protecteur notable en interdisant de salarier les enfants de moins de 8 ans. La limitation générale de la durée du travail apparaît en 1848, la liberté syndicale en 1884 et les congés payés en 1936.
+
+#01-09 2 C N3,N4
+Quel changement précis la loi du 25 mai 1864 a-t-elle opéré à propos de la grève ?
++ Elle a dépénalisé le délit de coalition, mais la grève demeurait encore une faute civile
+- Elle a inscrit le droit de grève dans la Constitution et interdit tout licenciement de gréviste
+- Elle a créé le délit pénal de coalition pour réprimer les mouvements ouvriers dans les usines
+- Elle a limité la grève au seul secteur public sous réserve d’un préavis de cinq jours
+> La loi du 25 mai 1864 a supprimé le délit pénal de coalition (créé en 1810), mais la participation à une grève restait considérée comme une faute civile jusqu’à sa consécration ultérieure (Préambule de 1946).
+
+#01-10 1 C N3,N5
+Quelle liberté fondamentale la loi Waldeck-Rousseau du 21 mars 1884 a-t-elle reconnue ?
++ La liberté syndicale, permettant aux syndicats de se constituer librement
+- La liberté de négocier un accord d’entreprise avec des délégués syndicaux internes
+- La liberté pour chaque salarié de choisir librement ses dates de congés payés
+- La liberté d’entreprendre par la suppression des corporations de l’Ancien Régime
+> La loi Waldeck-Rousseau du 21 mars 1884 consacre la liberté syndicale (suivie par la création de la CGT en 1895). La présence syndicale à l’intérieur même de l’entreprise (délégué syndical) viendra en 1968.
+
+#01-11 2 M N3
+Quelles deux règles fondamentales la loi de 1898 sur les accidents du travail a-t-elle instaurées ?
++ Une présomption simple de responsabilité de l’employeur lorsque l’accident survient au temps et au lieu du travail
++ Une indemnisation forfaitaire du préjudice, et non intégrale, en contrepartie pour les entreprises
+- L’obligation pour le salarié de prouver une faute lourde de l’employeur devant le tribunal correctionnel
+- Le financement intégral des accidents du travail par une cotisation prélevée uniquement sur les salariés
+> La loi de 1898 repose sur un compromis historique : elle renverse la charge de la preuve grâce à une présomption simple au profit du salarié, mais plafonne en contrepartie la réparation à une indemnisation forfaitaire.
+
+#01-12 2 C N3
+Quel grand principe du droit du travail une loi de 1919 a-t-elle posé en cas de concours entre deux normes accordant un même droit ?
++ Le principe de faveur (ordre public social), qui applique au salarié la norme la plus favorable
+- Le principe de hiérarchie inversée, qui fait toujours primer l’accord d’entreprise moins favorable
+- Le principe de non-rétroactivité absolue, qui écarte toute loi nouvelle pour les contrats en cours
+- Le principe de liberté contractuelle absolue, permettant de déroger au salaire minimum légal
+> La loi de 1919 a posé le principe de faveur (ordre public social) : lorsque deux normes portent sur un même droit, le salarié bénéficie de la plus favorable. Ce principe a ensuite été largement assoupli à partir de 2004 et 2017.
+
+#01-13 1 C N3,N4
+Quelles avancées sociales majeures sont rattachées à l’année 1936 (Front populaire et accords de Matignon) ?
++ Les premiers congés payés (15 jours), la semaine de 40 heures et les conventions collectives
+- La cinquième semaine de congés payés, la semaine de 39 heures et la création du CHSCT
+- Le premier Code du travail, le repos hebdomadaire de 24 heures et la journée de 8 heures
+- La création de l’assurance chômage, la retraite à 60 ans et le salaire minimum interprofessionnel
+> L’année 1936 (accords de Matignon et lois du Front populaire) marque l’instauration des premiers congés payés (15 jours), de la semaine de 40 heures, des conventions collectives et des délégués du personnel (p. 5).
+
+#01-14 2 C N3
+Qu’ont apporté les accords de Grenelle de 1968 en matière de représentation syndicale ?
++ L’instauration du délégué syndical, qui permet au syndicat d’exister à l’intérieur même de l’entreprise
+- La création de la première bourse du travail de France afin de regrouper les syndicats de métier
+- La fusion des délégués du personnel et du comité d’entreprise dans une instance unique élue
+- La suppression de l’obligation de négocier les conventions collectives au niveau des branches
+> Avant 1968, les syndicats (autorisés depuis 1884) n’existaient qu’à l’extérieur de l’entreprise. Les accords de Grenelle instaurent le délégué syndical au sein même de l’entreprise pour négocier les accords d’entreprise.
+
+#01-15 2 C N3,N4
+Quelle exigence fondamentale la loi du 13 juillet 1973 a-t-elle imposée à l’employeur qui prononce un licenciement ?
++ Justifier d’une cause réelle et sérieuse et respecter une procédure de licenciement
+- Obtenir systématiquement une autorisation préalable du juge judiciaire avant toute rupture
+- Verser une indemnité forfaitaire de dix mois de salaire quelle que soit l’ancienneté du salarié
+- Consulter par référendum l’ensemble des salariés de l’entreprise avant de notifier la rupture
+> La loi du 13 juillet 1973 encadre durablement le droit du licenciement en imposant à l’employeur un motif reposant sur une cause réelle et sérieuse ainsi que le respect d’une procédure légale.
+
+#01-16 2 C N4,N5
+Quelles réformes sociales majeures sont associées à l’année 1982 (lois Auroux et réformes du début du septennat) ?
++ La création du CHSCT, le passage à la semaine de 39 heures et la 5e semaine de congés payés
+- La création de la Sécurité sociale, le Préambule constitutionnel et les allocations familiales
+- Le passage à la semaine de 35 heures, la création du CSE et le barème des indemnités prud’homales
+- La dépénalisation de la grève, la loi sur les accidents du travail et la naissance de la CGT
+> En 1982, les lois Auroux et les réformes sociales instaurent notamment le CHSCT (et le règlement intérieur moderne), la semaine de 39 heures et la 5e semaine de congés payés (la retraite à 60 ans entrant en vigueur dans la foulée).
+
+#01-17 1 C N4
+Quel changement emblématique les lois Aubry de 1998 et 2000 ont-elles mis en œuvre ?
++ Le passage de la durée légale hebdomadaire de 39 heures à 35 heures
+- Le passage de la durée légale hebdomadaire de 48 heures à 40 heures
+- La suppression de toute majoration financière des heures supplémentaires
+- L’instauration du repos hebdomadaire obligatoire de 24 heures le dimanche
+> Les lois Aubry de 1998 et 2000 ont abaissé la durée légale hebdomadaire du travail de 39 heures (fixée en 1982) à 35 heures.
+
+#01-18 2 M N4,N5
+Quelles transformations majeures les ordonnances Macron du 22 septembre 2017 ont-elles introduites ?
++ La fusion des délégués du personnel, du CE et du CHSCT en un comité social et économique (CSE)
++ L’instauration d’un barème plafonnant les indemnités en cas de licenciement sans cause réelle et sérieuse
+- Le retour à la primauté systématique de l’accord de branche sur l’accord d’entreprise en toute matière
+- La création de l’inspection du travail et du premier conseil de prud’hommes en France
+> Les ordonnances du 22 septembre 2017 ont créé le CSE (fusion des anciennes IRP), promu la primauté de l’accord d’entreprise sur la branche (sauf exceptions) et instauré le barème Macron plafonnant les indemnités de licenciement abusif.
+
+#02-01 1 C N6
+En vertu de l’article 55 de la Constitution, quelle place occupent les traités internationaux régulièrement ratifiés dans la hiérarchie des normes ?
++ Une autorité supérieure à celle des lois nationales
+- Une valeur inférieure aux décrets et arrêtés ministériels
+- Une valeur strictement égale aux usages d’entreprise
+- Une simple valeur consultative sans effet devant le juge
+> L’article 55 de la Constitution dispose qu’un traité ou accord régulièrement ratifié ou approuvé a une autorité supérieure à celle des lois (sous réserve de réciprocité), ce qui inclut les conventions internationales du travail.
+
+#02-02 1 C N6
+En quelle année a été créée l’Organisation internationale du travail (OIT) et dans quelle ville siège-t-elle ?
++ Créée en 1919, elle siège à Genève
+- Créée en 1945, elle siège à Strasbourg
+- Créée en 1957, elle siège à Luxembourg
+- Créée en 1986, elle siège à Bruxelles
+> L’OIT a été créée en 1919, est rattachée aux Nations unies et siège à Genève. Strasbourg est le siège de la CEDH et Luxembourg celui de la CJUE.
+
+#02-03 2 C N6
+Selon le cours, quelle avancée du droit du travail français s’est directement inspirée d’une recommandation de l’OIT ?
++ L’instauration du droit de retrait des salariés portée par Jean Auroux
+- L’instauration de la cinquième semaine de congés payés pour les salariés
+- La création des délégués syndicaux à l’intérieur même de l’entreprise
+- Le passage de la durée légale hebdomadaire de 39 heures à 35 heures
+> Bien que l’impact global de l’OIT en France reste limité du fait de normes déjà protectrices, le cours cite comme inspiration directe l’instauration du droit de retrait en 1982 par Jean Auroux.
+
+#02-04 2 M N6,N7
+Selon le classement du cours, quels articles de la Convention européenne des droits de l’homme (1950) intéressent directement le droit du travail (et non indirectement) ?
++ L’article 4, qui interdit le travail forcé
++ L’article 11, qui garantit la liberté d’association et la liberté syndicale
+- L’article 6, qui consacre le droit général à un procès équitable
+- L’article 10, qui protège de façon générale la liberté d’expression
+> Les notes distinguent les articles directs de la ConvEDH — article 4 (interdiction du travail forcé) et article 11 (liberté syndicale) — des articles à portée indirecte en droit du travail (articles 2, 6, 8, 10 et 14).
+
+#02-05 2 P N7
+Un employeur sanctionne un salarié parce qu’il refuse d’adhérer au syndicat majoritaire de l’entreprise. Comment la CEDH apprécie-t-elle cette situation au regard de l’article 11 ?
++ Elle la sanctionne, car la liberté syndicale garantit le double choix d’adhérer ou de ne pas adhérer
+- Elle la valide, car la liberté syndicale impose à chaque travailleur de rejoindre un syndicat
+- Elle se déclare incompétente, car l’article 11 ne concerne que les partis politiques et non les syndicats
+- Elle l’autorise si l’obligation d’adhésion est prévue par la convention collective de branche
+> La CEDH interprète l’article 11 de la Convention comme garantissant une liberté syndicale positive et négative : chacun a le choix d’adhérer ou de ne pas adhérer à un syndicat, sans pouvoir être sanctionné pour son refus.
+
+#02-06 2 C N7
+Quel texte du Conseil de l’Europe adopté en 1961 complète la Convention européenne des droits de l’homme sur les droits sociaux ?
++ La Charte sociale européenne
+- Le Traité de Rome
+- L’Acte unique européen
+- La Déclaration des droits de l’homme et du citoyen
+> La Charte sociale européenne de 1961 émane du Conseil de l’Europe ; le juge national vérifie article par article s’il est d’effet direct pour l’appliquer directement. Le Traité de Rome (1957) et l’Acte unique (1986) relèvent de l’Union européenne.
+
+#02-07 2 C N8
+Quel changement de règle de vote l’Acte unique européen de 1986 a-t-il introduit pour débloquer l’adoption de directives sociales (comme en santé et sécurité au travail) ?
++ Le passage de l’unanimité à la majorité qualifiée
+- Le passage de la majorité simple à l’unanimité obligatoire
+- Le transfert intégral du pouvoir législatif au Parlement français
+- La suppression de l’obligation de transposer les directives en droit interne
+> Avant 1986, l’exigence d’unanimité bloquait l’adoption des directives sociales. L’Acte unique de 1986 a introduit la majorité qualifiée (en particulier en santé et sécurité au travail, art. 118A), permettant notamment la directive de 1989.
+
+#02-08 1 D N8
+Quelle distinction fondamentale oppose un règlement de l’Union européenne à une directive européenne ?
++ Le règlement est d’application directe, tandis que la directive doit être transposée en droit interne
+- La directive est d’application directe, tandis que le règlement exige toujours une loi de transposition
+- Le règlement s’applique uniquement au secteur public, tandis que la directive vise le secteur privé
+- La directive lie seulement les entreprises volontaires, tandis que le règlement lie uniquement l’État
+> Le règlement européen s’applique directement dans les États membres dès son entrée en vigueur. La directive fixe des objectifs et doit être transposée en droit interne (elle domine en droit social européen).
+
+#02-09 2 C N8
+Sur quel fondement le juge européen a-t-il contraint la France à lever l’interdiction générale du travail de nuit des femmes (avec réserve pour la femme enceinte) ?
++ Le principe d’égalité professionnelle et d’interdiction des discriminations entre femmes et hommes
+- L’interdiction du travail forcé prévue par l’article 4 de la Convention européenne des droits de l’homme
+- Le principe de liberté de circulation des marchandises institué par le Traité de Rome de 1957
+- Le devoir de travailler inscrit dans le Préambule de la Constitution française de 1946
+> Sur le fondement de l’égalité professionnelle entre femmes et hommes (directive de 1975), la CJUE a contraint la France à autoriser les femmes à travailler de nuit, car cette interdiction les privait d’emplois mieux rémunérés (réserve maintenue pour la grossesse).
+
+#02-10 2 C N8,N9
+À côté des grands droits sociaux (grève, emploi, santé, loisirs), quelle obligation atypique figure expressément dans le Préambule de la Constitution de 1946 ?
++ Le devoir de travailler
+- L’obligation d’adhérer à un syndicat représentatif
+- Le devoir d’accepter toute mutation professionnelle
+- L’obligation d’effectuer des heures supplémentaires
+> Alors que le Préambule de 1946 consacre essentiellement des droits (grève, emploi, santé, loisirs), l’un de ses alinéas énonce de façon atypique le « devoir de travailler », sur lequel s’est appuyé le Conseil constitutionnel.
+
+#02-11 2 D N9
+Quelles règles caractérisent la question prioritaire de constitutionnalité (QPC, art. 61-1 de la Constitution) ?
++ Elle ne peut pas être relevée d’office par le juge et arrive au Conseil constitutionnel sur renvoi de la Cour de cassation ou du Conseil d’État
+- Elle est soulevée librement d’office par le conseil de prud’hommes qui saisit directement le Conseil constitutionnel
+- Elle ne peut être posée qu’en première instance et jamais pour la première fois devant la Cour de cassation
+- Elle permet uniquement de contrôler la conformité d’un règlement intérieur à la convention collective de branche
+> La QPC vise à contrôler la conformité d’une disposition législative aux droits et libertés constitutionnels. Elle ne peut pas être relevée d’office par le juge, peut être soulevée en première instance, appel ou cassation, et passe par le filtre de la Cour de cassation ou du Conseil d’État.
+
+#02-12 1 C N9
+Quel article de la Constitution attribue au Parlement la compétence pour déterminer les principes fondamentaux du droit du travail et de la sécurité sociale ?
++ L’article 34 de la Constitution
+- L’article 55 de la Constitution
+- L’article 61-1 de la Constitution
+- L’article 11 de la Constitution
+> L’article 34 de la Constitution place les principes fondamentaux du droit du travail et de la sécurité sociale dans le domaine de la loi (compétence du Parlement). Les articles 55 et 61-1 concernent les traités et la QPC.
+
+#02-13 2 C N9
+Que prévoit la loi du 31 janvier 2007 (article L. 1 du Code du travail) lorsqu’un projet de réforme gouvernemental porte sur le droit du travail ?
++ Sauf urgence, le gouvernement propose d’abord une concertation aux partenaires sociaux avant que le Parlement ne légifère
+- Le Parlement est dessaisi définitivement de toute compétence législative au profit des syndicats patronaux et salariés
+- Tout projet de loi sociale doit être approuvé par un référendum auprès de tous les salariés avant son dépôt au Parlement
+- Les accords signés par les partenaires sociaux s’imposent directement sans jamais nécessiter de loi votée au Parlement
+> L’article L. 1 du Code du travail (loi du 31 janvier 2007) organise une concertation et une négociation préalables avec les partenaires sociaux sur les projets de réforme sociale (sauf urgence) ; le Parlement conserve ensuite son pouvoir de voter la loi.
+
+#02-14 2 C N9,N10
+Pourquoi la chambre sociale de la Cour de cassation a-t-elle défini elle-même des notions majeures comme le contrat de travail, la subordination ou la grève dans le secteur privé ?
++ Parce que l’article 4 du Code civil interdit au juge le déni de justice lorsque la loi est silencieuse ou imprécise
+- Parce que la Constitution interdit au Parlement de définir les notions fondamentales du droit du travail
+- Parce que les conventions collectives ont confié au seul juge judiciaire le monopole de la rédaction du Code du travail
+- Parce que le droit européen interdit aux États membres de définir le contrat de travail par la loi
+> En vertu de l’article 4 du Code civil, le juge ne peut refuser de juger sous prétexte du silence ou de l’obscurité de la loi. La chambre sociale a donc forgé les définitions du contrat de travail (1954), de la subordination (1996) ou du régime de la grève dans le privé.
+
+#02-15 2 P N10
+Une nouvelle loi impérative entre en vigueur en droit du travail. En application de l’article 2 du Code civil, quel est son effet sur les contrats de travail déjà conclus auparavant ?
++ Sans être rétroactive, elle s’applique immédiatement pour l’avenir aux contrats en cours d’exécution
+- Elle ne s’applique jamais aux contrats déjà signés, qui restent figés sous la loi du jour de l’embauche
+- Elle annule rétroactivement tous les salaires et avantages déjà versés depuis la signature du contrat
+- Elle ne s’applique aux contrats en cours qu’après signature d’un avenant individuel par chaque salarié
+> Selon l’article 2 du Code civil, la loi nouvelle n’est pas rétroactive mais est d’application immédiate : en droit du travail, les règles impératives (comme une revalorisation du SMIC) s’appliquent aussitôt pour l’avenir aux contrats déjà en cours.
+
+#02-16 2 D N11,N12
+Parmi ces dispositions d’un règlement intérieur, laquelle est illicite car elle porte une atteinte injustifiée aux libertés (art. L. 1321-3 et L. 1121-1) ?
++ Interdire aux salariés de l’entreprise de se marier entre eux
+- Imposer le port d’équipements de protection individuelle sur un poste à risque
+- Rappeler le respect du Code de la route dans l’enceinte de l’entreprise
+- Fixer l’échelle des sanctions disciplinaires applicables en cas de manquement
+> Une clause interdisant aux salariés de se marier entre eux porte une atteinte injustifiée à la liberté matrimoniale (tout comme une interdiction générale de toute discussion politique ou religieuse). Les trois autres clauses relèvent du contenu licite (sécurité et discipline).
+
+#02-17 2 P N11
+Un employeur met en place un règlement intérieur sans avoir préalablement consulté le CSE. Selon l’arrêt du 21 septembre 2022, que peut obtenir un syndicat devant le juge ?
++ La suspension du règlement intérieur en référé, car la consultation du CSE est une formalité substantielle
+- Rien, car l’avis du CSE ne liant pas l’employeur, son absence reste sans conséquence juridique
+- Uniquement une amende pénale contre le dirigeant, le règlement intérieur demeurant pleinement applicable
+- La dissolution immédiate du CSE pour défaut de diligence avant l’affichage du texte
+> Même si l’avis du CSE ne lie pas l’employeur, sa consultation est une formalité substantielle dont le défaut prive le règlement intérieur d’effet (Cass. soc., 4 juin 1969) et autorise un syndicat à en demander la suspension en référé (Cass. soc., 21 sept. 2022).
+
+#02-18 2 D N14
+Quelle portée juridique la jurisprudence (Cass. soc., 5 mai 2021) reconnaît-elle aux chartes éthiques et codes de conduite adoptés en entreprise ?
++ Sans portée autonome, ils valent engagement unilatéral, accord atypique ou note de service
+- Ils remplacent automatiquement la convention collective de branche dès leur adoption interne
+- Ils possèdent une valeur supérieure à la loi après validation par le conseil d’administration
+- Ils demeurent dépourvus de tout effet juridique et ne peuvent jamais fonder une sanction
+> Les chartes éthiques et codes de conduite n’ont pas de nature juridique propre : selon ce qu’ils contiennent, ils sont qualifiés d’engagement unilatéral, d’accord atypique ou de note de service (pouvant fonder le pouvoir disciplinaire sous contrôle de l’inspecteur du travail).
+
+#02-19 2 D N12
+Quelle différence oppose l’action d’un salarié devant le conseil de prud’hommes à celle du CSE devant le tribunal judiciaire contre une clause illicite du règlement intérieur ?
++ Le conseil de prud’hommes déclare la clause inopposable au seul salarié demandeur, tandis que le tribunal judiciaire peut ordonner son retrait
+- Le conseil de prud’hommes annule la clause pour toute l’entreprise, tandis que le tribunal judiciaire ne tranche que des litiges individuels
+- Seul le conseil de prud’hommes peut être saisi contre un règlement intérieur, le tribunal judiciaire étant toujours incompétent
+- Les deux juridictions renvoient obligatoirement le dossier au juge administratif sans pouvoir statuer
+> Un salarié qui conteste une clause devant le CPH obtient seulement qu’elle lui soit déclarée inopposable. Le CSE (doté de la personnalité morale à partir de 50 salariés) peut saisir le tribunal judiciaire pour obtenir le retrait de la disposition illicite.
+
+#02-20 1 D N13
+D’après le cours, quelle différence de forme oppose principalement un engagement unilatéral de l’employeur à un usage d’entreprise ?
++ L’engagement unilatéral s’appuie sur un écrit (règlement intérieur, courriel, PV de CSE), tandis que l’usage est une pratique non écrite
+- L’usage doit être déposé au greffe du conseil de prud’hommes, tandis que l’engagement unilatéral reste oral
+- L’engagement unilatéral exige la signature d’un syndicat représentatif, tandis que l’usage est voté par le CSE
+- L’usage ne peut concerner que les salaires de base, tandis que l’engagement unilatéral porte uniquement sur les horaires
+> Selon tes notes (p. 13), l’engagement unilatéral repose sur un support écrit (règlement intérieur, courriel, PV de CSE) exigé à titre de preuve, alors que l’usage est une pratique non écrite (en droit positif, l’écrit n’est toutefois pas une condition de validité mais de preuve).
+
+#02-21 3 M N14
+Quelles conditions l’employeur doit-il cumuler pour dénoncer valablement un usage d’entreprise ou un engagement unilatéral à durée indéterminée ?
++ Informer les représentants du personnel (CSE) et prévenir individuellement chaque salarié concerné
++ Respecter un délai de prévenance suffisant avant la suppression de l’avantage
+- Motiver obligatoirement la dénonciation par des difficultés économiques certifiées par un expert
+- Se contenter d’un simple affichage sur le panneau de l’entreprise sans prévenir individuellement les salariés
+> La dénonciation n’a pas à être motivée, mais exige l’information des représentants du personnel, une information individuelle de chaque salarié concerné (un simple affichage ne suffit pas, Cass. soc., 13 oct. 2010) et un délai de prévenance suffisant. À défaut, l’avantage est maintenu.
+
+#02-22 3 D N13
+Qualifié de « pièce du statut collectif », comment s’articule un engagement unilatéral écrit de l’employeur avec le contrat individuel de travail ?
++ Il n’est pas incorporé au contrat du seul fait qu’il est écrit, et il prévaut sur le contrat s’il est plus favorable
+- Il est automatiquement contractualisé dès qu’il est écrit et ne peut plus être dénoncé sans l’accord de chaque salarié
+- Il s’efface toujours devant le contrat de travail, même lorsque l’engagement unilatéral est plus avantageux
+- Le salarié peut valablement y renoncer d’avance dès le jour de la signature de son contrat de travail
+> L’avantage issu d’un engagement unilatéral n’est pas contractualisé du seul fait de l’écrit (Cass. soc., 11 janv. 2000), ce qui permet sa dénonciation. S’il est plus favorable, il prévaut sur le contrat et le salarié ne peut y renoncer à l’embauche (Cass. soc., 5 juin 2001).
+
+#02-23 3 P N13
+Un employeur accorde par engagement unilatéral à durée déterminée une prime pour deux ans, et l’exécute de bonne foi jusqu’à son échéance. Selon l’arrêt du 3 avril 2024, doit-il suivre la procédure de dénonciation pour y mettre fin au terme prévu ?
++ Non, l’engagement à durée déterminée cesse de plein droit au terme prévu sans information préalable
+- Oui, il doit obligatoirement informer le CSE et chaque salarié trois mois avant l’échéance
+- Oui, faute de dénonciation formelle, la prime se transforme automatiquement en clause du contrat de travail
+- Non, mais uniquement si l’entreprise emploie moins de cinquante salariés à la date du terme
+> Par son arrêt du 3 avril 2024, la chambre sociale distingue l’engagement à durée indéterminée (qui exige préavis et information pour être dénoncé) de l’engagement à durée déterminée : exécuté de bonne foi, ce dernier cesse à son terme sans information préalable.
+
+#02-24 2 D N14
+Selon la jurisprudence (Cass. soc., 29 juin 1999), qu’est-ce qu’une recommandation patronale ?
++ Une décision unilatérale d’un groupement ou syndicat d’employeurs qui s’impose à tous ses adhérents
+- Un avis facultatif émis par le CSE à destination de la direction lors d’un mouvement de grève
+- Une circulaire du ministère du Travail adressée aux inspecteurs du travail d’un département
+- Une lettre de référence remise par un ancien employeur à un salarié qui quitte l’entreprise
+> La recommandation patronale est une décision unilatérale d’un syndicat ou groupement d’employeurs (par exemple pour verser une prime ou revaloriser des minima) qui s’impose à tous ses adhérents (Cass. soc., 29 juin 1999).
+
+#02-25 1 D N15
+Quelle distinction l’article L. 2221-2 du Code du travail établit-il entre une convention collective et un accord collectif ?
++ La convention collective traite de l’ensemble des conditions d’emploi et garanties sociales ; l’accord collectif ne porte que sur un ou plusieurs sujets
+- La convention collective est conclue uniquement au niveau d’une entreprise ; l’accord collectif est toujours national
+- La convention collective est décidée unilatéralement par l’employeur ; l’accord collectif est voté par le Parlement
+- La convention collective concerne les seuls cadres ; l’accord collectif concerne les seuls salariés non cadres
+> Aux termes de l’article L. 2221-2, la convention collective a vocation à régir l’ensemble des conditions d’emploi, de formation, de travail et des garanties sociales, tandis que l’accord collectif ne traite que d’un ou de plusieurs thèmes précis.
+
+#02-26 3 D N15,N16
+Dans l’articulation en trois blocs entre convention de branche et accord d’entreprise (art. L. 2253-1 à L. 2253-3), comment s’opposent le bloc 1 et le bloc 3 ?
++ Dans le bloc 1, la branche prévaut impérativement (sauf garanties au moins équivalentes) ; dans le bloc 3, l’accord d’entreprise prévaut sur la branche
+- Dans le bloc 1, l’accord d’entreprise prévaut toujours ; dans le bloc 3, la convention de branche prévaut impérativement
+- Dans les blocs 1 et 3, la convention de branche prévaut seulement si elle a inscrit une clause expresse de verrouillage
+- Dans le bloc 1 comme dans le bloc 3, le contrat individuel prime toujours sur toute convention collective
+> Dans le bloc 1 (salaires minima hiérarchiques, classifications…), la branche prévaut impérativement sauf garanties au moins équivalentes. Dans le bloc 2, la branche peut verrouiller par clause expresse. Dans le bloc 3 (toutes les autres matières), l’accord d’entreprise prévaut.
+
+#02-27 3 P N16
+Un salarié demande à cumuler une prime issue de la convention collective et une prime d’entreprise qui ont exactement le même objet et la même cause, sans stipulation contraire. Que répond la jurisprudence (Ass. plén., 18 mars 1988 ; Cass. soc., 8 janv. 2025) ?
++ Ces avantages ne peuvent pas se cumuler ; seul le plus favorable des deux est accordé au salarié
+- Les deux primes se cumulent intégralement dès lors qu’elles proviennent de deux sources juridiques différentes
+- L’employeur choisit librement de verser la prime la moins élevée entre les deux textes applicables
+- Le cumul est toujours imposé lorsque l’une des deux primes figure dans le contrat de travail
+> Selon le principe de non-cumul (Ass. plén., 18 mars 1988 ; confirmé le 8 janv. 2025), des avantages ayant le même objet ou la même cause ne se cumulent pas, quelle que soit leur source (contrat compris) : seul le plus favorable s’applique, sauf stipulation contraire.
+
+#02-28 3 C N16
+Dans une entreprise de moins de 11 salariés dépourvue de délégué syndical, à quelles conditions un projet d’accord proposé par l’employeur devient-il un accord collectif valide (art. L. 2232-21 et L. 2232-22) ?
++ Après un délai de réflexion de 15 jours, s’il est ratifié par les deux tiers du personnel
+- Dès le jour de sa présentation, s’il est approuvé à la majorité simple des salariés présents
+- Après un délai de réflexion d’un mois, s’il est validé par l’inspecteur du travail sans vote
+- Uniquement s’il est approuvé à l’unanimité de tous les salariés inscrits à l’effectif
+> Dans les très petites entreprises de moins de 11 salariés sans délégué syndical ni conseil d’entreprise, l’employeur peut soumettre un projet d’accord aux salariés : il vaut accord valide après un délai de réflexion de 15 jours et ratification à la majorité des deux tiers du personnel.
