@@ -1,5 +1,7 @@
 # Quiz d’Arthur : guide pour les agents
 
+> **Depuis le 30/12/2026, ce site est géré par Arthur et son propre agent** (décision de Thomas). Ici : ne rien ajouter, corriger ni publier sans une demande d'Arthur ou de Thomas. Garder ce site en ligne tel quel jusqu'à ce qu'Arthur ait sa propre adresse et y ait transféré sa progression ; ne jamais supprimer le dépôt ni changer l'adresse avant.
+
 Site public : https://mrthomaslef.github.io/quiz-arthur/ (GitHub Pages, branche `main`, racine).
 
 ## Interdits
