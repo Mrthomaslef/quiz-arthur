@@ -1,0 +1,9 @@
+@lot 7
+
+#04-29 3 C N31
+Un syndicat représentatif veut agir en justice pour un salarié victime de discrimination, sans avoir reçu de mandat de sa part. À quelle condition le peut-il ?
++ Le salarié a été averti par écrit et ne s’y est pas opposé dans les 15 jours
+- Le salarié a été averti oralement et ne s’y est pas opposé dans les 2 mois
+- Le salarié est adhérent du syndicat depuis au moins 5 ans au jour de l’action
+- Le Défenseur des droits a autorisé l’action par un avis rendu dans les 15 jours
+> Le syndicat peut agir sans mandat, mais l’intéressé doit être averti par écrit et garde 15 jours pour s’opposer. Les 5 ans du cours concernent la prescription et l’ancienneté exigée des associations, pas celle de l’adhérent.

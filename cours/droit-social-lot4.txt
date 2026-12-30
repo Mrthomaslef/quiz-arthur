@@ -430,7 +430,7 @@ Quelle particularité caractérise le délit pénal de risque causé à autrui (
 - Il exige la preuve d’un décès ou d’une incapacité permanente du salarié
 - Il ne s’applique qu’aux personnes morales, jamais au chef d’entreprise
 - Il relève de la compétence exclusive du conseil de prud’hommes
-> Le délit de mise en danger d’autrui est une infraction formelle : exposer directement autrui à un risque immédiat suffit, sans qu’un accident soit nécessaire. Il relève du juge pénal.
+> Le délit de mise en danger d’autrui est une infraction formelle : elle punit le fait d’exposer directement autrui à un risque immédiat de mort ou de blessure grave, en violant délibérément une obligation de sécurité, même sans accident. Il relève du juge pénal.
 
 #10-15 2 D N73
 Quelle différence oppose l’obligation de sécurité du salarié à celle de l’employeur ?

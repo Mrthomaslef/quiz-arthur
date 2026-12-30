@@ -320,14 +320,6 @@ Dans quelles conditions une différence de traitement liée à un critère habit
 - Jamais, car l’article L. 1133-1 interdit absolument toute différence de traitement sans exception
 > Les différences de traitement restent exceptionnellement admises lorsqu’elles répondent à une exigence professionnelle essentielle et déterminante, poursuivent un objectif légitime et demeurent proportionnées (art. L. 1133-1 ; métiers physiques, rôles artistiques, entreprises de tendance).
 
-#04-15 3 C N31
-Pour engager une action de groupe contre une discrimination devant le tribunal judiciaire, quelle étape préalable et quel délai s’imposent au syndicat ou à l’association ?
-+ Demander d’abord à l’employeur de faire cesser la discrimination, puis attendre un délai de 6 mois
-- Saisir directement le conseil de prud’hommes en référé dans les 15 jours suivant le constat des faits
-- Obtenir d’abord une mise en demeure de l’inspecteur du travail, puis attendre un délai de 2 mois
-- Saisir le Défenseur des droits pour médiation obligatoire, puis attendre un délai de 12 mois
-> Avant d’introduire une action de groupe en matière de discrimination devant le tribunal judiciaire, le syndicat ou l’association doit mettre l’employeur en demeure de faire cesser la situation et attendre un délai de 6 mois (tes notes citent les anciens art. L. 1134-7 et L. 1134-9, abrogés par la loi DDADUE du 30 avril 2025 qui a unifié le régime tout en conservant cette mise en demeure et ce délai de 6 mois).
-
 #04-16 2 C N31
 Quel procédé de preuve spécifique des discriminations à l’embauche a été consacré par la loi du 27 janvier 2017, et quelle autorité indépendante peut aussi intervenir (y compris d’office) ?
 + Le « testing » comme mode de preuve, et le Défenseur des droits

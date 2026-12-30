@@ -15,7 +15,7 @@ const [, , QUAND, PROFIL, NB] = process.argv, U = 'https://mrthomaslef.github.io
     const t = { etat: await etat(), titre: await p.locator('.question h1').innerText(), ...(await info()) }; fs.writeFileSync(TEMOIN, JSON.stringify(t)); console.log('avant :', t.version, t.n, 'questions,', Object.keys(t.etat.q).length, 'vues');
   } else {
     const t = JSON.parse(fs.readFileSync(TEMOIN)); let i;
-    for (let k = 0; k < 10; k++) { await p.waitForTimeout(3000); await p.goto(U + '#/'); await p.reload(); await p.locator('.continuer').waitFor(); i = await info(); if (i.n === +NB) break; }
+    for (let k = 0; k < 10; k++) { await p.waitForTimeout(3000); await p.goto(U + '#/'); await p.reload(); await p.locator('.continuer').waitFor(); i = await info(); if (i.n === +NB && i.version !== t.version) break; }
     assert.equal(i.n, +NB); assert.notEqual(i.version, t.version); await p.waitForTimeout(1500); assert.equal((await info()).caches.length, 1);
     const e = await etat(); assert.deepEqual(e.q, t.etat.q); assert.deepEqual(e.seance, t.etat.seance);
     await p.locator('.continuer').click(); assert.equal(await p.locator('.question h1').innerText(), t.titre);
