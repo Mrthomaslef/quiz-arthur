@@ -59,9 +59,9 @@ En matière d’égalité salariale entre femmes et hommes, quelle obligation sp
 #08-12 2 D N62
 Comment la preuve fonctionne-t-elle devant le juge lorsqu’un salarié invoque une discrimination salariale ?
 + Le salarié présente des faits laissant supposer la discrimination, puis l’employeur justifie par des éléments objectifs
-- Le salarié doit prouver seul l’intention discriminatoire de son employeur, sans partage de la preuve
-- L’employeur est présumé fautif dès le dépôt de la requête, sans aucun élément à fournir par le salarié
-- Le juge saisit d’office l’inspecteur du travail qui tranche seul la réalité de la discrimination
+- Le salarié doit prouver l’intention discriminatoire de son employeur, sans partage de la preuve
+- L’employeur est présumé fautif dès le dépôt de la requête, sans élément à fournir par le salarié
+- Le salarié prouve l’écart de salaire et son caractère volontaire, puis l’employeur prouve sa bonne foi
 > Le régime probatoire se déroule en deux temps : le salarié apporte des indices factuels (par exemple un écart de salaire à poste égal), et l’employeur doit alors démontrer des justifications objectives étrangères à toute discrimination.
 
 #08-13 2 P S17
@@ -195,9 +195,9 @@ En cas de circonstances exceptionnelles, jusqu’à quel plafond hebdomadaire l�
 #09-10 2 P S19
 Un salarié propose à son employeur de renoncer à ses deux semaines de congés payés contre une prime équivalente, alors que son contrat continue. L’employeur peut-il accepter ?
 + Non, les congés doivent être pris et ne sont remplacés par une indemnité qu’à la rupture du contrat
-- Oui, si le salarié formule sa renonciation par écrit devant deux témoins
-- Oui, à condition que le salarié conserve au moins cinq jours ouvrables de repos
-- Non, sauf si l’entreprise emploie moins de vingt salariés en période de forte activité
+- Oui, si le salarié formule sa renonciation par écrit et peut se rétracter sous 15 jours
+- Oui, à condition que le salarié conserve au moins trois semaines de congés dans l’année
+- Non, sauf si la prime versée est au moins égale au double du salaire habituel
 > Le droit aux congés payés est d’ordre public : en cours de contrat, les congés doivent être pris effectivement et ne peuvent pas être remplacés par une indemnité. L’indemnité compensatrice n’intervient qu’en fin de contrat.
 
 #09-11 2 C S18
@@ -428,8 +428,8 @@ Quelle conséquence indemnitaire entraîne la reconnaissance de la faute inexcus
 Quelle particularité caractérise le délit pénal de risque causé à autrui (art. 223-1 du Code pénal) en santé et sécurité au travail ?
 + C’est une infraction formelle : elle peut être punie même sans accident ni dommage effectif
 - Il exige la preuve d’un décès ou d’une incapacité permanente du salarié
+- Il n’est constitué que si un salarié a été blessé, même légèrement
 - Il ne s’applique qu’aux personnes morales, jamais au chef d’entreprise
-- Il relève de la compétence exclusive du conseil de prud’hommes
 > Le délit de mise en danger d’autrui est une infraction formelle : elle punit le fait d’exposer directement autrui à un risque immédiat de mort ou de blessure grave, en violant délibérément une obligation de sécurité, même sans accident. Il relève du juge pénal.
 
 #10-15 2 D N73

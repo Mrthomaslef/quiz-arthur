@@ -99,17 +99,17 @@ Quelle sanction encourt un licenciement prononcé en violation injustifiée d’
 #11-14 1 C S21,N48,N49
 Quels textes ou autorités encadrent principalement la protection des données personnelles des salariés en cas de vidéosurveillance ou de géolocalisation ?
 + Le RGPD et la CNIL, qui garantissent les droits d’information, d’accès et de rectification
-- Le seul règlement intérieur de l’entreprise, validé par le greffe du conseil de prud’hommes
-- Les conventions collectives de branche, à l’exclusion de toute réglementation européenne
-- Le ministère de l’Économie et l’URSSAF, sans contrôle d’une autorité dédiée aux données
+- Le règlement intérieur et le conseil de prud’hommes, qui valident chaque dispositif de contrôle
+- Le RGPD et l’inspection du travail, qui délivrent une autorisation avant chaque installation
+- Le Code civil et le Défenseur des droits, qui garantissent un droit à indemnisation
 > Dès lors qu’un dispositif de contrôle (vidéosurveillance, géolocalisation, suivi informatique) traite des données personnelles, le RGPD et la CNIL s’appliquent, garantissant notamment les droits d’information, d’accès et de rectification.
 
 #01-01 1 C N1,N2
 Quelles sont les deux grandes composantes qui forment ensemble le droit social ?
 + Le droit du travail et le droit de la sécurité sociale
-- Le droit commercial et le droit des sociétés privées
-- Le droit constitutionnel et le droit administratif général
-- Le droit de la consommation et le droit de la concurrence
+- Le droit du travail et le droit de la fonction publique
+- Le droit de la sécurité sociale et le droit fiscal
+- Le droit du travail et le droit des sociétés
 > Le droit social regroupe deux grands volets : le droit de la sécurité sociale (garantir un revenu aux personnes ne pouvant plus ou pas travailler) et le droit du travail (structurer les relations entre employeurs et salariés).
 
 #01-02 2 C N1
@@ -123,33 +123,33 @@ Aux côtés de la maladie, de la famille, de la retraite et des risques professi
 #01-03 2 D N1
 Quelle différence majeure oppose le modèle bismarckien au modèle beveridgien de financement de la Sécurité sociale ?
 + Le modèle bismarckien repose sur les cotisations sociales liées au travail, le modèle beveridgien sur l’impôt
-- Le modèle bismarckien est financé par des dons privés, le modèle beveridgien par des emprunts bancaires
+- Le modèle bismarckien repose sur l’impôt, le modèle beveridgien sur les cotisations sociales liées au travail
 - Le modèle bismarckien est d’origine britannique, le modèle beveridgien est né en Allemagne au XIXe siècle
-- Le modèle bismarckien couvre uniquement les retraites, le modèle beveridgien couvre uniquement la maladie
+- Le modèle bismarckien repose sur l’épargne individuelle, le modèle beveridgien sur les cotisations des employeurs
 > Le modèle allemand de Bismarck finance la protection sociale par des cotisations assises sur le travail (modèle dont la France s’est historiquement inspirée via l’Alsace-Moselle), tandis que le modèle britannique de Beveridge la finance par l’impôt.
 
 #01-04 1 D N2
 En droit du travail, que couvrent respectivement les relations individuelles et les relations collectives ?
 + Les relations individuelles portent sur le contrat de chaque salarié ; les collectives couvrent les IRP, la négociation collective et les conflits collectifs
-- Les relations individuelles concernent uniquement les cadres ; les collectives concernent uniquement les ouvriers et employés
-- Les relations individuelles relèvent du tribunal de commerce ; les collectives relèvent du conseil de prud’hommes
+- Les relations individuelles portent sur les accords d’entreprise ; les collectives couvrent les conventions de branche et les accords nationaux
+- Les relations individuelles couvrent l’embauche et la rupture ; les collectives couvrent l’exécution du contrat et la rémunération
 - Les relations individuelles regroupent les accords de branche ; les collectives regroupent la formation et la rupture du contrat
 > Les relations individuelles organisent le lien entre l’employeur et chaque salarié à travers le contrat (formation, exécution, rupture). Les relations collectives portent sur les IRP, la négociation collective et les conflits collectifs (grève).
 
 #01-05 2 C N2
 Quels sont les quatre niveaux principaux de négociation des conventions et accords collectifs cités dans le cours ?
 + National interprofessionnel, branche, entreprise et groupe d’entreprises
-- Communal, départemental, régional et national interprofessionnel
-- Individuel, service, établissement et chambre de commerce
-- Syndical, prud’homal, ministériel et parlementaire
+- National interprofessionnel, branche, département et établissement
+- Européen, national interprofessionnel, régional et entreprise
+- Branche, entreprise, service et contrat individuel
 > Les notes distinguent quatre niveaux principaux de négociation collective : l’accord national interprofessionnel (ANI), la convention collective de branche, l’accord d’entreprise et l’accord de groupe.
 
 #01-06 2 D N2
 Quelle position la Révolution française a-t-elle adoptée vis-à-vis des libertés individuelles et des libertés collectives du travail ?
 + Elle a consacré la liberté individuelle du travail en supprimant les corporations, mais a refusé les libertés collectives
-- Elle a instauré la liberté syndicale et le droit de grève dès 1789 tout en maintenant les corporations de métiers
-- Elle a interdit toute liberté de choisir son métier pour réserver l’emploi aux membres de l’administration royale
-- Elle a créé simultanément le Code du travail, les conventions collectives et la Sécurité sociale dès 1791
+- Elle a supprimé les corporations et reconnu en échange la liberté syndicale et le droit de grève
+- Elle a maintenu les corporations de métiers, tout en reconnaissant la liberté d’association des salariés
+- Elle a consacré les libertés collectives, mais a refusé la liberté individuelle de choisir sa profession
 > Les révolutionnaires ont proclamé la liberté individuelle (libre choix de sa profession, suppression des corporations), l’égalité et la laïcité, mais sont restés hostiles aux libertés collectives (association, syndicat, grève), jugées sources de troubles.
 
 #01-07 1 C N3
@@ -195,9 +195,9 @@ Quelles deux règles fondamentales la loi de 1898 sur les accidents du travail a
 #01-12 2 C N3
 Quel grand principe du droit du travail une loi de 1919 a-t-elle posé en cas de concours entre deux normes accordant un même droit ?
 + Le principe de faveur (ordre public social), qui applique au salarié la norme la plus favorable
-- Le principe de hiérarchie inversée, qui fait toujours primer l’accord d’entreprise moins favorable
-- Le principe de non-rétroactivité absolue, qui écarte toute loi nouvelle pour les contrats en cours
-- Le principe de liberté contractuelle absolue, permettant de déroger au salaire minimum légal
+- Le principe de spécialité, qui applique au salarié la norme la plus proche de son entreprise
+- Le principe de hiérarchie des normes, qui fait toujours primer la loi sur l’accord collectif
+- Le principe d’application immédiate, qui fait primer la norme la plus récente des deux
 > La loi de 1919 a posé le principe de faveur (ordre public social) : lorsque deux normes portent sur un même droit, le salarié bénéficie de la plus favorable. Ce principe a ensuite été largement assoupli à partir de 2004 et 2017.
 
 #01-13 1 C N3,N4
@@ -219,9 +219,9 @@ Qu’ont apporté les accords de Grenelle de 1968 en matière de représentation
 #01-15 2 C N3,N4
 Quelle exigence fondamentale la loi du 13 juillet 1973 a-t-elle imposée à l’employeur qui prononce un licenciement ?
 + Justifier d’une cause réelle et sérieuse et respecter une procédure de licenciement
-- Obtenir systématiquement une autorisation préalable du juge judiciaire avant toute rupture
-- Verser une indemnité forfaitaire de dix mois de salaire quelle que soit l’ancienneté du salarié
-- Consulter par référendum l’ensemble des salariés de l’entreprise avant de notifier la rupture
+- Obtenir l’autorisation préalable de l’inspection du travail avant tout licenciement
+- Proposer un reclassement au salarié avant tout licenciement, quel qu’en soit le motif
+- Verser une indemnité minimale de six mois de salaire, quelle que soit l’ancienneté
 > La loi du 13 juillet 1973 encadre durablement le droit du licenciement en imposant à l’employeur un motif reposant sur une cause réelle et sérieuse ainsi que le respect d’une procédure légale.
 
 #01-16 2 C N4,N5
@@ -251,9 +251,9 @@ Quelles transformations majeures les ordonnances Macron du 22 septembre 2017 ont
 #02-01 1 C N6
 En vertu de l’article 55 de la Constitution, quelle place occupent les traités internationaux régulièrement ratifiés dans la hiérarchie des normes ?
 + Une autorité supérieure à celle des lois nationales
-- Une valeur inférieure aux décrets et arrêtés ministériels
-- Une valeur strictement égale aux usages d’entreprise
-- Une simple valeur consultative sans effet devant le juge
+- Une autorité égale à celle des lois nationales
+- Une autorité inférieure à celle des lois nationales
+- Une autorité supérieure à celle de la Constitution
 > L’article 55 de la Constitution dispose qu’un traité ou accord régulièrement ratifié ou approuvé a une autorité supérieure à celle des lois (sous réserve de réciprocité), ce qui inclut les conventions internationales du travail.
 
 #02-02 1 C N6
@@ -307,9 +307,9 @@ Quel changement de règle de vote l’Acte unique européen de 1986 a-t-il intro
 #02-08 1 D N8
 Quelle distinction fondamentale oppose un règlement de l’Union européenne à une directive européenne ?
 + Le règlement est d’application directe, tandis que la directive doit être transposée en droit interne
-- La directive est d’application directe, tandis que le règlement exige toujours une loi de transposition
-- Le règlement s’applique uniquement au secteur public, tandis que la directive vise le secteur privé
-- La directive lie seulement les entreprises volontaires, tandis que le règlement lie uniquement l’État
+- La directive est d’application directe, tandis que le règlement doit être transposé en droit interne
+- Le règlement fixe seulement des objectifs, tandis que la directive impose aussi les moyens de les atteindre
+- Le règlement et la directive doivent tous deux être transposés, mais dans des délais différents
 > Le règlement européen s’applique directement dans les États membres dès son entrée en vigueur. La directive fixe des objectifs et doit être transposée en droit interne (elle domine en droit social européen).
 
 #02-09 2 C N8
@@ -347,17 +347,17 @@ Quel article de la Constitution attribue au Parlement la compétence pour déter
 #02-13 2 C N9
 Que prévoit la loi du 31 janvier 2007 (article L. 1 du Code du travail) lorsqu’un projet de réforme gouvernemental porte sur le droit du travail ?
 + Sauf urgence, le gouvernement propose d’abord une concertation aux partenaires sociaux avant que le Parlement ne légifère
-- Le Parlement est dessaisi définitivement de toute compétence législative au profit des syndicats patronaux et salariés
-- Tout projet de loi sociale doit être approuvé par un référendum auprès de tous les salariés avant son dépôt au Parlement
-- Les accords signés par les partenaires sociaux s’imposent directement sans jamais nécessiter de loi votée au Parlement
+- Le gouvernement doit obtenir l’accord des partenaires sociaux avant de pouvoir déposer son projet au Parlement
+- Le gouvernement consulte les partenaires sociaux une fois le texte voté, avant la publication des décrets
+- Le gouvernement soumet d’abord son projet au Conseil constitutionnel, qui consulte les partenaires sociaux
 > L’article L. 1 du Code du travail (loi du 31 janvier 2007) organise une concertation et une négociation préalables avec les partenaires sociaux sur les projets de réforme sociale (sauf urgence) ; le Parlement conserve ensuite son pouvoir de voter la loi.
 
 #02-14 2 C N9,N10
 Pourquoi la chambre sociale de la Cour de cassation a-t-elle défini elle-même des notions majeures comme le contrat de travail, la subordination ou la grève dans le secteur privé ?
 + Parce que l’article 4 du Code civil interdit au juge le déni de justice lorsque la loi est silencieuse ou imprécise
-- Parce que la Constitution interdit au Parlement de définir les notions fondamentales du droit du travail
-- Parce que les conventions collectives ont confié au seul juge judiciaire le monopole de la rédaction du Code du travail
-- Parce que le droit européen interdit aux États membres de définir le contrat de travail par la loi
+- Parce que l’article 34 de la Constitution confie au juge les principes fondamentaux du droit du travail
+- Parce que l’article 2 du Code civil permet au juge de créer des règles générales applicables à tous
+- Parce que l’article L. 1 du Code du travail délègue au juge la définition des notions sociales
 > En vertu de l’article 4 du Code civil, le juge ne peut refuser de juger sous prétexte du silence ou de l’obscurité de la loi. La chambre sociale a donc forgé les définitions du contrat de travail (1954), de la subordination (1996) ou du régime de la grève dans le privé.
 
 #02-15 2 P N10
@@ -380,24 +380,24 @@ Parmi ces dispositions d’un règlement intérieur, laquelle est illicite car e
 Un employeur met en place un règlement intérieur sans avoir préalablement consulté le CSE. Selon l’arrêt du 21 septembre 2022, que peut obtenir un syndicat devant le juge ?
 + La suspension du règlement intérieur en référé, car la consultation du CSE est une formalité substantielle
 - Rien, car l’avis du CSE ne liant pas l’employeur, son absence reste sans conséquence juridique
-- Uniquement une amende pénale contre le dirigeant, le règlement intérieur demeurant pleinement applicable
-- La dissolution immédiate du CSE pour défaut de diligence avant l’affichage du texte
+- Une amende contre le dirigeant, le règlement intérieur demeurant applicable en attendant
+- Le retrait du règlement par l’inspecteur du travail, seul compétent pour en suspendre les effets
 > Même si l’avis du CSE ne lie pas l’employeur, sa consultation est une formalité substantielle dont le défaut prive le règlement intérieur d’effet (Cass. soc., 4 juin 1969) et autorise un syndicat à en demander la suspension en référé (Cass. soc., 21 sept. 2022).
 
 #02-18 2 D N14
 Quelle portée juridique la jurisprudence (Cass. soc., 5 mai 2021) reconnaît-elle aux chartes éthiques et codes de conduite adoptés en entreprise ?
 + Sans portée autonome, ils valent engagement unilatéral, accord atypique ou note de service
-- Ils remplacent automatiquement la convention collective de branche dès leur adoption interne
-- Ils possèdent une valeur supérieure à la loi après validation par le conseil d’administration
-- Ils demeurent dépourvus de tout effet juridique et ne peuvent jamais fonder une sanction
+- Ils valent toujours règlement intérieur, même sans consultation du CSE ni dépôt
+- Ils ont une portée propre, distincte de l’engagement unilatéral et de la note de service
+- Ils n’ont qu’une valeur morale et ne peuvent pas fonder le pouvoir disciplinaire
 > Les chartes éthiques et codes de conduite n’ont pas de nature juridique propre : selon ce qu’ils contiennent, ils sont qualifiés d’engagement unilatéral, d’accord atypique ou de note de service (pouvant fonder le pouvoir disciplinaire sous contrôle de l’inspecteur du travail).
 
 #02-19 2 D N12
 Quelle différence oppose l’action d’un salarié devant le conseil de prud’hommes à celle du CSE devant le tribunal judiciaire contre une clause illicite du règlement intérieur ?
 + Le conseil de prud’hommes déclare la clause inopposable au seul salarié demandeur, tandis que le tribunal judiciaire peut ordonner son retrait
-- Le conseil de prud’hommes annule la clause pour toute l’entreprise, tandis que le tribunal judiciaire ne tranche que des litiges individuels
-- Seul le conseil de prud’hommes peut être saisi contre un règlement intérieur, le tribunal judiciaire étant toujours incompétent
-- Les deux juridictions renvoient obligatoirement le dossier au juge administratif sans pouvoir statuer
+- Le conseil de prud’hommes annule la clause pour toute l’entreprise, tandis que le tribunal judiciaire l’écarte pour le seul demandeur
+- Le conseil de prud’hommes juge les clauses de discipline, tandis que le tribunal judiciaire juge les clauses de sécurité
+- Le conseil de prud’hommes donne un avis sur la clause, tandis que le tribunal judiciaire transmet le dossier au juge administratif
 > Un salarié qui conteste une clause devant le CPH obtient seulement qu’elle lui soit déclarée inopposable. Le CSE (doté de la personnalité morale à partir de 50 salariés) peut saisir le tribunal judiciaire pour obtenir le retrait de la disposition illicite.
 
 #02-20 1 D N13
@@ -443,9 +443,9 @@ Selon la jurisprudence (Cass. soc., 29 juin 1999), qu’est-ce qu’une recomman
 #02-25 1 D N15
 Quelle distinction l’article L. 2221-2 du Code du travail établit-il entre une convention collective et un accord collectif ?
 + La convention collective traite de l’ensemble des conditions d’emploi et garanties sociales ; l’accord collectif ne porte que sur un ou plusieurs sujets
-- La convention collective est conclue uniquement au niveau d’une entreprise ; l’accord collectif est toujours national
-- La convention collective est décidée unilatéralement par l’employeur ; l’accord collectif est voté par le Parlement
-- La convention collective concerne les seuls cadres ; l’accord collectif concerne les seuls salariés non cadres
+- La convention collective est conclue au niveau de la branche ; l’accord collectif est conclu au niveau de l’entreprise
+- La convention collective s’impose à l’employeur ; l’accord collectif n’a que la valeur d’une recommandation
+- La convention collective est signée par les syndicats ; l’accord collectif est ratifié directement par les salariés
 > Aux termes de l’article L. 2221-2, la convention collective a vocation à régir l’ensemble des conditions d’emploi, de formation, de travail et des garanties sociales, tandis que l’accord collectif ne traite que d’un ou de plusieurs thèmes précis.
 
 #02-26 3 D N15,N16
