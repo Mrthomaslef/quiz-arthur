@@ -22,7 +22,7 @@ En-tête : thème-numéro, niveau 1 à 3, type (C connaissance, D distinction, P
 
 2. `node outils/construire.mjs` contrôle tout, fabrique `data/` et `sw.js`, et calcule la version. Ne pas modifier ces fichiers à la main.
 3. Relecture à l’aveugle : `node outils/aveugle.mjs N > /tmp/aveugle.txt`, faire répondre un agent neuf avec le cours seul, puis `node outils/comparer.mjs reponses.txt`. Corriger chaque désaccord.
-4. `node --test essais/` puis `essais/lancer.sh` (navigateur sur le Mac Studio), puis envoi sur GitHub.
+4. `node --test essais/*.test.mjs` puis `essais/lancer.sh` (navigateur sur le Mac Studio), puis envoi sur GitHub.
 
 ## Règles qui protègent la progression
 - **Un identifiant ne change jamais et n’est jamais réutilisé.** Question retirée : supprimer son bloc, son numéro reste mort.
